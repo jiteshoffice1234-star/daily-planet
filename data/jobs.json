@@ -4,8 +4,26 @@
     "access": "https://remotive.com/api/remote-jobs + https://remoteok.com/api - public feeds used with attribution",
     "note": "AI-related roles filtered by keyword; statuses recomputed from last_verified and deadlines on every page load"
   },
-  "updated_at": "2027-01-01T17:31:12.010Z",
+  "updated_at": "2027-01-01T23:50:09.975Z",
   "items": [
+    {
+      "id": "remoteok-1139624",
+      "title": "Applied AI Solution Architect (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of Veterans Affairs (VA) CCDSO portfolio. The ",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624"
+      },
+      "published_at": "2026-12-31T20:45:02+00:00",
+      "first_discovered": "2027-01-01T23:50:09.974Z",
+      "last_verified": "2027-01-01T23:50:09.974Z",
+      "status": "OPEN"
+    },
     {
       "id": "remoteok-1139622",
       "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",

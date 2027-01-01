@@ -4,8 +4,19 @@
     "access": "public RSS feeds; titles and links only, never republished articles",
     "note": "classification: official-announcement = the company speaking about itself (a claim by that company); press-report = a journalist's report. Daily Planet verifies before turning either into a story."
   },
-  "updated_at": "2027-01-01T17:31:14.532Z",
+  "updated_at": "2027-01-01T23:50:11.184Z",
   "items": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "2027-01-01T18:00:00.000Z",
+      "source": {
+        "label": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      "source_type": "press-report",
+      "first_seen": "2027-01-01T23:50:10.936Z"
+    },
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
