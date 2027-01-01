@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiteshoffice1234-star.github.io/daily-planet/sitemap.xml

@@ -1,0 +1,226 @@
+{
+  "source": {
+    "name": "Remotive (official public API) + RemoteOK (official feed)",
+    "access": "https://remotive.com/api/remote-jobs + https://remoteok.com/api - public feeds used with attribution",
+    "note": "AI-related roles filtered by keyword; statuses recomputed from last_verified and deadlines on every page load"
+  },
+  "updated_at": "2027-01-01T17:31:12.010Z",
+  "items": [
+    {
+      "id": "remoteok-1139622",
+      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " NVIDIAâs Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives. You will combine hands-on software engineering, deep cybersecurity expertise, and product judgment",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622"
+      },
+      "published_at": "2026-12-31T15:00:04+00:00",
+      "first_discovered": "2027-01-01T17:31:12.006Z",
+      "last_verified": "2027-01-01T17:31:12.006Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139602",
+      "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602"
+      },
+      "published_at": "2026-12-30T17:15:14+00:00",
+      "first_discovered": "2027-01-01T17:31:12.007Z",
+      "last_verified": "2027-01-01T17:31:12.007Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139594",
+      "title": "Senior COBOL Programmer, zOS Mainframe",
+      "company": "Unisys",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " What success looks like in this role: Senior COBOL developer supporting legacy manufacturing applications (AMAPS and MSS, including MSS Aftermarket) on IBM z/OS. The role is the most experienced technical voice on the Unisys team: it absorbs knowledge from long-tenured subject matter experts, captu",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594"
+      },
+      "published_at": "2026-12-30T15:15:03+00:00",
+      "first_discovered": "2027-01-01T17:31:12.007Z",
+      "last_verified": "2027-01-01T17:31:12.007Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139563",
+      "title": "Product Manager - AI Inference & Model Serving",
+      "company": "Mirantis",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Ku",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563"
+      },
+      "published_at": "2026-12-29T02:20:14+00:00",
+      "first_discovered": "2027-01-01T17:31:12.007Z",
+      "last_verified": "2027-01-01T17:31:12.007Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139562",
+      "title": "Product Manager, AI Inference Infrastructure",
+      "company": "Mirantis",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " Company Description About Mirantis &amp; the Role Mirantis builds k0rdent AI , a Kubernetes-native control plane for operating GPU infrastructure and distributed AI workloads across on-premises, cloud, edge, and sovereign data centers. Weâre hiring a Product Manager to own AI inference and model ",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562"
+      },
+      "published_at": "2026-12-29T02:00:15+00:00",
+      "first_discovered": "2027-01-01T17:31:12.007Z",
+      "last_verified": "2027-01-01T17:31:12.007Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139541",
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "company": "PDI Technologies",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By âConnecting Convenienceâ across the globe, we empower businesses to increase productivity, make more inform",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
+      },
+      "published_at": "2026-12-28T12:40:21+00:00",
+      "first_discovered": "2027-01-01T17:31:12.008Z",
+      "last_verified": "2027-01-01T17:31:12.008Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139534",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+      },
+      "published_at": "2026-12-26T01:00:22+00:00",
+      "first_discovered": "2027-01-01T17:31:12.008Z",
+      "last_verified": "2027-01-01T17:31:12.008Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139531",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "location": "Worldwide",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Op",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531"
+      },
+      "published_at": "2026-12-26T00:00:21+00:00",
+      "first_discovered": "2027-01-01T17:31:12.008Z",
+      "last_verified": "2027-01-01T17:31:12.008Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139508",
+      "title": "AI/ML Engineer",
+      "company": "Solvative",
+      "location": "Asia",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should h",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508"
+      },
+      "published_at": "2026-12-24T08:20:20+00:00",
+      "first_discovered": "2027-01-01T17:31:12.009Z",
+      "last_verified": "2027-01-01T17:31:12.009Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139468",
+      "title": "$6K Monthly Customer Service Agent",
+      "company": "LaBottega USA",
+      "location": "Remote",
+      "work_mode": "remote",
+      "salary": "$240000",
+      "description": " DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. We are looking for a reliable, customer-focused Customer Service Representative to join our team. In this role, you will serve as the voice of our company, helping customers navigate products, resolve issues, and leave ev",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468"
+      },
+      "published_at": "2026-12-23T16:19:41+00:00",
+      "first_discovered": "2027-01-01T17:31:12.009Z",
+      "last_verified": "2027-01-01T17:31:12.009Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remoteok-1139454",
+      "title": "VP, AI Safety",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "work_mode": "remote",
+      "salary": null,
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We",
+      "apply_url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+      "source": {
+        "label": "RemoteOK (official public feed)",
+        "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454"
+      },
+      "published_at": "2026-12-23T05:00:22+00:00",
+      "first_discovered": "2027-01-01T17:31:12.009Z",
+      "last_verified": "2027-01-01T17:31:12.009Z",
+      "status": "OPEN"
+    },
+    {
+      "id": "remotive-https-remotive-com-remote-jobs-software-development-tech-lea",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "location": "Remote",
+      "work_mode": "remote",
+      "salary": "$170k - $200k",
+      "description": " About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "source": {
+        "label": "Remotive (official public API)",
+        "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+      },
+      "published_at": "2026-12-14T20:34:41",
+      "first_discovered": "2027-01-01T17:31:11.524Z",
+      "last_verified": "2027-01-01T17:31:11.524Z",
+      "status": "OPEN"
+    }
+  ]
+}

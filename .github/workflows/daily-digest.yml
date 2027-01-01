@@ -1,0 +1,24 @@
+name: Daily industry digest
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: digest
+  cancel-in-progress: false
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: node scripts/daily-digest.mjs
+      - name: Commit digest + archive
+        run: |
+          git config user.name "daily-planet-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data archives drafts
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "daily digest $(date -u +'%Y-%m-%d')" && git push; fi

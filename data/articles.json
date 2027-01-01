@@ -1,0 +1,303 @@
+{
+  "site": {
+    "name": "Daily Planet News",
+    "updated_at": "2027-01-01T17:20:00Z",
+    "edition": "Launch build",
+    "note": "Stories flagged sample:true are layout placeholders, not reporting. Editorial direction pending."
+  },
+  "articles": [
+    {
+      "slug": "welcome-to-daily-planet-news",
+      "headline": "Welcome to Daily Planet News: our founding note",
+      "dek": "An independent digital paper, built in the open, starting with what we can verify and nothing we can't.",
+      "category": "world",
+      "tags": ["about", "launch"],
+      "author": "The Editors",
+      "published_at": "2027-01-01T09:00:00Z",
+      "updated_at": "2027-01-01T09:00:00Z",
+      "sample": false,
+      "breaking": false,
+      "featured": true,
+      "trending_score": 9.1,
+      "image": "assets/img/world-desk.jpg",
+      "image_alt": "A newspaper press room at dawn, printing presses and glowing screens",
+      "image_credit": "Illustration: Daily Planet News",
+      "source": {"label": "Daily Planet staff"},
+      "body": [
+        "Daily Planet News begins today as an independent digital publication with a simple working rule: we publish what we can verify, attribute everything we take from someone else, and say plainly when a story cannot yet be confirmed.",
+        "This launch build is intentionally spare. The front page, sections, search, trending and a fully attributed automated discovery desk are live. The editorial direction, the beats we will prioritise and the voice of the paper are still being decided, and the pages here will say so rather than pretend otherwise.",
+        "## What you can hold us to",
+        "Original reporting, not aggregation. Sources named on every borrowed fact. A correction appended, never slipped in. No invented quotes, dates or numbers, from us or from our automated desks.",
+        "The paper will grow as its editorial direction settles. Until then, every placeholder on this site is labelled, and every automated feed is labelled with exactly where it came from.",
+        "You can read our full standards on the About page, and watch the machinery itself in the open repository that hosts this site."
+      ]
+    },
+    {
+      "slug": "how-we-source-and-attribute-stories",
+      "headline": "How we source and attribute stories",
+      "dek": "The sourcing rules every Daily Planet story runs under, including what we do when a fact is only a claim.",
+      "category": "world",
+      "tags": ["standards", "sourcing"],
+      "author": "The Editors",
+      "published_at": "2027-01-01T10:30:00Z",
+      "updated_at": "2027-01-01T10:30:00Z",
+      "sample": false,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 7.4,
+      "image": "",
+      "source": {"label": "Daily Planet staff"},
+      "body": [
+        "Every story on this paper carries three stamps: who wrote it, when it was published and where its facts came from. When a fact comes from an outside source rather than our own verification, the story says so in the same breath that it states the fact.",
+        "Aggregated material is a lead, not a story. A claim made by a source is reported as a claim. A number is printed only when the document or the original record behind it has been read.",
+        "## When we cannot verify",
+        "We wait. A story that cannot be confirmed does not run softened, it runs late or not at all, and if it never runs you will never hear that we had it.",
+        "Corrections are appended in place with a dated note. The original error is not hidden, because a reader who saw it deserves to know what changed."
+      ]
+    },
+    {
+      "slug": "the-ai-tools-desk-how-it-works",
+      "headline": "The AI tools desk: how our automated discovery pipeline works",
+      "dek": "Every two hours the desk checks the AI tools landscape, files what is new, and sends it to human review. Here is the whole machine.",
+      "category": "ai",
+      "tags": ["ai desk", "automation", "there's an ai for that"],
+      "author": "Daily Planet News Desk",
+      "published_at": "2027-01-01T11:15:00Z",
+      "updated_at": "2027-01-01T11:15:00Z",
+      "sample": false,
+      "breaking": false,
+      "featured": true,
+      "trending_score": 8.8,
+      "image": "assets/img/ai-desk.jpg",
+      "image_alt": "Abstract illustration of newsprint merging into circuit traces",
+      "image_credit": "Illustration: Daily Planet News",
+      "source": {"label": "Daily Planet staff"},
+      "body": [
+        "The AI tools desk is an automated research pipeline that watches the AI tools landscape so our editors do not have to refresh directories all day. Its primary discovery source is There's An AI For That, one of the largest public directories of AI tools.",
+        "Every two hours, a scheduled job reads the directory's public listing pages, compares what it finds against the paper's discovery database, and files anything genuinely new: the tool's name, its listing description quoted verbatim, its task category, its pricing as listed, and the exact page where it was seen.",
+        "## The rules the desk works under",
+        "It reads public listing pages only, honours the source's robots.txt and terms of service, and never touches restricted or login-gated interfaces. If the source blocks the read, the desk records that nothing could be checked and waits for the next cycle rather than working around it.",
+        "Nothing the desk finds is published automatically. Each discovery becomes a draft in the editorial review queue, with the source attribution attached and the source's claims marked as the source's claims. A draft becomes a Daily Planet article only after editorial review, and only with facts we can independently verify.",
+        "Duplicate entries are prevented by matching against the database before anything is filed, and every record carries a first-seen date and a last-checked timestamp.",
+        "There's An AI For That is a source of information for this desk, not the owner of this paper and not affiliated with it. Our reporting remains our own."
+      ]
+    },
+    {
+      "slug": "reading-an-ai-directory-like-a-reporter",
+      "headline": "Reading an AI directory like a reporter: what listings can and cannot tell you",
+      "dek": "A short field guide to treating tool listings as claims, and the questions that turn a listing into a story.",
+      "category": "ai",
+      "tags": ["analysis", "media literacy"],
+      "author": "Daily Planet News Desk",
+      "published_at": "2027-01-01T12:40:00Z",
+      "updated_at": "2027-01-01T12:40:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 6.9,
+      "image": "",
+      "source": {"label": "Daily Planet staff"},
+      "body": [
+        "A directory listing is a claim made by the person who submitted it. It says what a tool is supposed to do, not what it does, and the gap between those two things is where most AI coverage goes wrong.",
+        "The questions that turn a listing into a story are boring and effective. Does the tool's own site say the same thing as the listing? Has anyone outside the maker demonstrated the claim? What does the pricing page actually charge, and when does the free tier stop being free?",
+        "## The habit worth keeping",
+        "Quote the listing as a listing. Attribute it. Then go and check. None of that is glamorous, and it is the entire difference between coverage that lasts and coverage that evaporates.",
+        "This piece is a layout placeholder while the paper's editorial direction is finalised, and it is labelled as such everywhere it appears."
+      ]
+    },
+    {
+      "slug": "sample-the-quiet-economics-of-free-tiers",
+      "headline": "The quiet economics of the free tier",
+      "dek": "How AI products price their free plans, and what a reader should check before trusting one.",
+      "category": "business",
+      "tags": ["pricing", "analysis"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T08:20:00Z",
+      "updated_at": "2027-01-01T08:20:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 5.8,
+      "image": "",
+      "source": {"label": "Sample content"},
+      "body": [
+        "Free tiers are not charity; they are pricing. The meter usually runs on limits you hit at the worst moment: a cap on monthly calls, a watermark on exports, a wait queue that lengthens exactly when your deadline does.",
+        "A careful reader checks three things before trusting a free plan: what the limit is measured in, what happens to your work when you cross it, and whether the paid step-up is priced per seat, per month or per success.",
+        "## What this means for buyers",
+        "None of this makes free tiers bad. It makes them a trial with terms, and terms are meant to be read. This placeholder exists to demonstrate the business section's layout."
+      ]
+    },
+    {
+      "slug": "sample-what-makes-a-correction-trustworthy",
+      "headline": "What makes a correction trustworthy",
+      "dek": "Notes on the mechanics of admitting error in public, from papers that do it well.",
+      "category": "world",
+      "tags": ["standards"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T07:05:00Z",
+      "updated_at": "2027-01-01T07:05:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 4.9,
+      "image": "",
+      "source": {"label": "Sample content"},
+      "body": [
+        "A good correction does three things at once: it says what was wrong, it says what is right, and it stays attached to the original story where readers will actually see it.",
+        "Papers that hide corrections in a footer train their readers to distrust the footer. Papers that append them to the story train their readers that the story is alive and watched.",
+        "This placeholder piece exists to demonstrate layout and is labelled as a sample."
+      ]
+    },
+    {
+      "slug": "sample-the-case-for-slow-tech-criticism",
+      "headline": "The case for slow tech criticism",
+      "dek": "Why the most useful technology writing often arrives weeks after the launch, not hours before it.",
+      "category": "technology",
+      "tags": ["criticism", "analysis"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T06:30:00Z",
+      "updated_at": "2027-01-01T06:30:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 6.2,
+      "image": "assets/img/technology-desk.jpg",
+      "image_alt": "Abstract illustration of circuitry and printing press rollers",
+      "image_credit": "Illustration: Daily Planet News",
+      "source": {"label": "Sample content"},
+      "body": [
+        "Launch-day coverage tells you what a product promises. Week-three coverage tells you what it does when the Wi-Fi is bad, the queue is long and the demo account has expired.",
+        "The best criticism waits for the moment the marketing ends and the usage begins, then reports the difference.",
+        "This placeholder piece exists to demonstrate the technology section's layout."
+      ]
+    },
+    {
+      "slug": "sample-how-science-stories-lose-the-caveats",
+      "headline": "How science stories lose their caveats",
+      "dek": "A preprint becomes a headline, the confidence interval disappears, and by Friday everyone believes something stronger than the evidence.",
+      "category": "science",
+      "tags": ["media literacy"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T05:45:00Z",
+      "updated_at": "2027-01-01T05:45:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 5.1,
+      "image": "",
+      "source": {"label": "Sample content"},
+      "body": [
+        "Every scientific result arrives wearing its hedges: sample sizes, confidence intervals, the words 'in mice'. Somewhere between the paper and the headline, the hedges are stripped off, and the finding arrives in public stronger than the evidence behind it.",
+        "The fix is unglamorous: report the caveat in the same sentence as the claim, every time.",
+        "This placeholder piece exists to demonstrate the science section's layout."
+      ]
+    },
+    {
+      "slug": "sample-why-box-scores-lie-a-little",
+      "headline": "Why box scores lie a little",
+      "dek": "The numbers on the scoreboard are true and still tell less than half the story.",
+      "category": "sports",
+      "tags": ["analysis"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T04:50:00Z",
+      "updated_at": "2027-01-01T04:50:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 4.2,
+      "image": "",
+      "source": {"label": "Sample content"},
+      "body": [
+        "A box score records what happened. It cannot record what almost happened, what was tried in vain, or which thirty seconds bent the whole match.",
+        "The scoreline is the beginning of a sports story, never the end.",
+        "This placeholder piece exists to demonstrate the sports section's layout."
+      ]
+    },
+    {
+      "slug": "sample-the-future-of-the-local-music-venue",
+      "headline": "The future of the local music venue",
+      "dek": "Small rooms run on thin margins and loyal regulars. What keeps them open keeps a city interesting.",
+      "category": "culture",
+      "tags": ["music", "cities"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T04:10:00Z",
+      "updated_at": "2027-01-01T04:10:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": false,
+      "trending_score": 4.6,
+      "image": "",
+      "source": {"label": "Sample content"},
+      "body": [
+        "The economics of a 200-capacity room are brutal and simple: rent, sound engineers, and a Tuesday night nobody books. What keeps such rooms alive is a crowd that treats them as a habit rather than an option.",
+        "This placeholder piece exists to demonstrate the culture section's layout."
+      ]
+    },
+    {
+      "slug": "sample-covering-launches-without-the-hype",
+      "headline": "Covering launches without the hype",
+      "dek": "A launch is a claim with a stage. Reporting it means holding the applause until the facts arrive.",
+      "category": "technology",
+      "tags": ["standards"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T03:30:00Z",
+      "updated_at": "2027-01-01T03:30:00Z",
+      "sample": true,
+      "breaking": true,
+      "featured": false,
+      "trending_score": 7.9,
+      "image": "",
+      "source": {"label": "Sample content"},
+      "body": [
+        "A product launch is a company describing its own future. The reporter's job is to separate the description from the delivery: what shipped, what is promised, what is quietly missing from the demo.",
+        "None of that requires cynicism. It requires the sentence 'the company says', and the discipline to earn the sentence without it.",
+        "This placeholder piece exists to demonstrate layout, including the breaking-news ticker it is currently animating across the top of your screen."
+      ]
+    },
+    {
+      "slug": "sample-the-ai-beat-is-a-business-beat-now",
+      "headline": "The AI beat is a business beat now",
+      "dek": "Model releases, pricing pages and enterprise contracts have become one continuous story.",
+      "category": "ai",
+      "tags": ["analysis", "business"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T02:55:00Z",
+      "updated_at": "2027-01-01T02:55:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": true,
+      "trending_score": 8.3,
+      "image": "assets/img/ai-desk.jpg",
+      "image_alt": "Abstract illustration of newsprint merging into circuit traces",
+      "image_credit": "Illustration: Daily Planet News",
+      "source": {"label": "Sample content"},
+      "body": [
+        "Ten years ago the AI beat lived in research labs. Today the interesting documents are pricing pages, enterprise contracts and terms of service, which makes the AI beat a business beat with a physics problem attached.",
+        "The publications that do this well read the boring documents first and the demos second.",
+        "This placeholder piece exists to demonstrate layout."
+      ]
+    },
+    {
+      "slug": "sample-cities-that-read-at-night",
+      "headline": "Cities that read at night",
+      "dek": "What the survival of late-opening bookshops says about a street, a neighbourhood and a city's attention.",
+      "category": "culture",
+      "tags": ["cities", "books"],
+      "author": "Sample Desk",
+      "published_at": "2027-01-01T02:20:00Z",
+      "updated_at": "2027-01-01T02:20:00Z",
+      "sample": true,
+      "breaking": false,
+      "featured": true,
+      "trending_score": 6.6,
+      "image": "assets/img/culture-desk.jpg",
+      "image_alt": "A warm-lit bookshop interior at night seen from the street",
+      "image_credit": "Illustration: Daily Planet News",
+      "source": {"label": "Sample content"},
+      "body": [
+        "A bookshop open past eleven says something about the street it stands on: that people walk there at night, that rents have not yet eaten the ground floor, that someone is willing to lose sleep over literature.",
+        "This placeholder piece exists to demonstrate the culture section's layout."
+      ]
+    }
+  ]
+}

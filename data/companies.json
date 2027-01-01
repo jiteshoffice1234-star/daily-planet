@@ -1,0 +1,18 @@
+{
+  "source": {"name": "editorial baseline", "access": "public company information; verify before quoting specifics"},
+  "updated_at": "2027-01-01T17:30:00Z",
+  "items": [
+    {"id": "openai", "name": "OpenAI", "focus": "Frontier models, ChatGPT, API platform", "hq": "San Francisco, USA", "tracked_since": "2027-01-01", "site": "https://openai.com"},
+    {"id": "anthropic", "name": "Anthropic", "focus": "Claude models, safety research", "hq": "San Francisco, USA", "tracked_since": "2027-01-01", "site": "https://www.anthropic.com"},
+    {"id": "google-deepmind", "name": "Google DeepMind", "focus": "Gemini models, science AI", "hq": "London, UK / Mountain View, USA", "tracked_since": "2027-01-01", "site": "https://deepmind.google"},
+    {"id": "meta-ai", "name": "Meta AI", "focus": "Llama open-weights models", "hq": "Menlo Park, USA", "tracked_since": "2027-01-01", "site": "https://ai.meta.com"},
+    {"id": "nvidia", "name": "NVIDIA", "focus": "AI accelerators, CUDA, Nemotron models", "hq": "Santa Clara, USA", "tracked_since": "2027-01-01", "site": "https://www.nvidia.com"},
+    {"id": "deepseek", "name": "DeepSeek", "focus": "Open-weights reasoning models", "hq": "Hangzhou, China", "tracked_since": "2027-01-01", "site": "https://www.deepseek.com"},
+    {"id": "mistral", "name": "Mistral AI", "focus": "Open and commercial European models", "hq": "Paris, France", "tracked_since": "2027-01-01", "site": "https://mistral.ai"},
+    {"id": "qwen", "name": "Qwen (Alibaba)", "focus": "Open-weights Qwen model family", "hq": "Hangzhou, China", "tracked_since": "2027-01-01", "site": "https://qwen.ai"},
+    {"id": "moonshot", "name": "Moonshot AI (Kimi)", "focus": "Kimi models, long context", "hq": "Beijing, China", "tracked_since": "2027-01-01", "site": "https://www.moonshot.ai"},
+    {"id": "xai", "name": "xAI", "focus": "Grok models", "hq": "Palo Alto, USA", "tracked_since": "2027-01-01", "site": "https://x.ai"},
+    {"id": "cohere", "name": "Cohere", "focus": "Enterprise LLMs, retrieval", "hq": "Toronto, Canada", "tracked_since": "2027-01-01", "site": "https://cohere.com"},
+    {"id": "microsoft-ai", "name": "Microsoft (AI platform)", "focus": "Copilot, Azure AI, Foundry", "hq": "Redmond, USA", "tracked_since": "2027-01-01", "site": "https://www.microsoft.com/ai"}
+  ]
+}
