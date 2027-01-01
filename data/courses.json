@@ -1,11 +1,95 @@
 {
-  "source": {"name": "editorial baseline of well-known public courses", "access": "course pages verified at listing level; re-verify price and enrolment before recommending"},
+  "source": {
+    "name": "editorial baseline of well-known public courses",
+    "access": "course pages verified at listing level; re-verify price and enrolment before recommending"
+  },
   "updated_at": "2027-01-01T17:30:00Z",
   "items": [
-    {"id": "elements-of-ai", "name": "Elements of AI", "institution": "University of Helsinki + MinnaLearn", "price": "free", "certificate": "free certificate available", "duration": "self-paced (~30 h total)", "level": "beginner", "url": "https://www.elementsofai.com", "prerequisites": "none", "status": "listed", "first_recorded": "2027-01-01", "last_checked": "2027-01-01"},
-    {"id": "fastai-practical-deep-learning", "name": "Practical Deep Learning for Coders", "institution": "fast.ai", "price": "free", "certificate": "none", "duration": "self-paced", "level": "intermediate (Python required)", "url": "https://course.fast.ai", "prerequisites": "Python", "status": "listed", "first_recorded": "2027-01-01", "last_checked": "2027-01-01"},
-    {"id": "hf-learn", "name": "Hugging Face Courses (LLM, agents, audio, vision)", "institution": "Hugging Face", "price": "free", "certificate": "certificates on completion", "duration": "self-paced", "level": "beginner to advanced", "url": "https://huggingface.co/learn", "prerequisites": "Python for most", "status": "listed", "first_recorded": "2027-01-01", "last_checked": "2027-01-01"},
-    {"id": "google-ml-crash-course", "name": "Machine Learning Crash Course", "institution": "Google", "price": "free", "certificate": "none", "duration": "self-paced", "level": "beginner", "url": "https://developers.google.com/machine-learning/crash-course", "prerequisites": "basic algebra, some coding", "status": "listed", "first_recorded": "2027-01-01", "last_checked": "2027-01-01"},
-    {"id": "freecodecamp-ml", "name": "freeCodeCamp Machine Learning with Python", "institution": "freeCodeCamp", "price": "free", "certificate": "free certification", "duration": "self-paced (~300 h track)", "level": "beginner to intermediate", "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/", "prerequisites": "Python", "status": "listed", "first_recorded": "2027-01-01", "last_checked": "2027-01-01"}
+    {
+      "id": "elements-of-ai",
+      "name": "Elements of AI",
+      "institution": "University of Helsinki + MinnaLearn",
+      "price": "free",
+      "certificate": "free certificate available",
+      "duration": "self-paced (~30 h total)",
+      "level": "beginner",
+      "url": "https://www.elementsofai.com",
+      "prerequisites": "none",
+      "status": "listed",
+      "first_recorded": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "role_mapping": [
+        "ai-product"
+      ]
+    },
+    {
+      "id": "fastai-practical-deep-learning",
+      "name": "Practical Deep Learning for Coders",
+      "institution": "fast.ai",
+      "price": "free",
+      "certificate": "none",
+      "duration": "self-paced",
+      "level": "intermediate (Python required)",
+      "url": "https://course.fast.ai",
+      "prerequisites": "Python",
+      "status": "listed",
+      "first_recorded": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "role_mapping": [
+        "ai-engineer"
+      ]
+    },
+    {
+      "id": "hf-learn",
+      "name": "Hugging Face Courses (LLM, agents, audio, vision)",
+      "institution": "Hugging Face",
+      "price": "free",
+      "certificate": "certificates on completion",
+      "duration": "self-paced",
+      "level": "beginner to advanced",
+      "url": "https://huggingface.co/learn",
+      "prerequisites": "Python for most",
+      "status": "listed",
+      "first_recorded": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "role_mapping": [
+        "ai-engineer",
+        "prompt-engineer"
+      ]
+    },
+    {
+      "id": "google-ml-crash-course",
+      "name": "Machine Learning Crash Course",
+      "institution": "Google",
+      "price": "free",
+      "certificate": "none",
+      "duration": "self-paced",
+      "level": "beginner",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "prerequisites": "basic algebra, some coding",
+      "status": "listed",
+      "first_recorded": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "role_mapping": [
+        "ai-engineer"
+      ]
+    },
+    {
+      "id": "freecodecamp-ml",
+      "name": "freeCodeCamp Machine Learning with Python",
+      "institution": "freeCodeCamp",
+      "price": "free",
+      "certificate": "free certification",
+      "duration": "self-paced (~300 h track)",
+      "level": "beginner to intermediate",
+      "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/",
+      "prerequisites": "Python",
+      "status": "listed",
+      "first_recorded": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "role_mapping": [
+        "ai-engineer"
+      ]
+    }
   ]
 }

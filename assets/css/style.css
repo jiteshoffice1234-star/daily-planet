@@ -156,3 +156,5 @@ footer .legal{border-top:1px solid #3a3a3a;font-family:var(--sans);font-size:11.
 
 .nav2 .wrap::-webkit-scrollbar{display:none}
 .nav2 .wrap{scrollbar-width:none}
+
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.topbar .live-dot{animation:none}*{scroll-behavior:auto}}

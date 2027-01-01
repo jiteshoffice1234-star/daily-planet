@@ -1,0 +1,10 @@
+{
+  "source": {"name": "official creator channels, embedded via permitted players", "access": "YouTube embeds of official uploads; never rehosted"},
+  "updated_at": "2027-01-01T17:40:00Z",
+  "note": "Links are to the creators' own uploads. Each entry must be re-verified against the channel page before being featured in an article. Report a dead link instead of substituting an unofficial copy.",
+  "items": [
+    {"id": "vid-3b1b-nn", "title": "But what is a neural network? (deep learning chapter 1)", "channel": "3Blue1Brown (official)", "url": "https://www.youtube.com/watch?v=aircAruvnKk", "embed": "https://www.youtube-nocookie.com/embed/aircAruvnKk", "topic": "ML fundamentals", "level": "beginner", "first_recorded": "2027-01-01", "last_checked": "2027-01-01", "status": "listed"},
+    {"id": "vid-karpathy-gpt", "title": "Let's build GPT: from scratch, in code, spelled out", "channel": "Andrej Karpathy (official)", "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY", "embed": "https://www.youtube-nocookie.com/embed/kCc8FmEb1nY", "topic": "LLMs, deep dive", "level": "intermediate", "first_recorded": "2027-01-01", "last_checked": "2027-01-01", "status": "listed"},
+    {"id": "vid-fcc-ml", "title": "Machine learning for everybody", "channel": "freeCodeCamp.org (official)", "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg", "embed": "https://www.youtube-nocookie.com/embed/i_LwzRVP7bg", "topic": "ML fundamentals", "level": "beginner", "first_recorded": "2027-01-01", "last_checked": "2027-01-01", "status": "listed"}
+  ]
+}

@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
       - run: node scripts/discovery.mjs
+      - run: node scripts/source-health.mjs
       - run: node scripts/generate-rss.mjs
       - name: Commit updates
         run: |

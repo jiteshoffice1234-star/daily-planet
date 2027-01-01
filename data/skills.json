@@ -1,0 +1,54 @@
+{
+  "source": {"name": "original Daily Planet editorial learning paths", "access": "n/a - original; resources linked are official and free-first"},
+  "updated_at": "2027-01-01T17:40:00Z",
+  "note": "Effort figures are clearly-labelled estimates, not promises. Nothing here claims the reader has completed a skill; each path ends in a practical project you can actually show.",
+  "roles": [
+    {
+      "id": "ai-automation-analyst",
+      "role": "AI automation analyst / engineer",
+      "why": "The fastest-paid entry point for non-researchers: businesses pay for removed busywork.",
+      "path": [
+        {"step": 1, "skill": "Process mapping & spreadsheets", "why_it_matters": "Every automation starts as a documented process; you cannot automate what you cannot describe.", "prerequisites": "none", "effort": "~1 week (estimate)", "free_resources": ["https://developers.google.com/machine-learning/crash-course (for later)", "any spreadsheet fundamentals course"], "project": "Map one real process end to end, with every hand-off and failure point."},
+        {"step": 2, "skill": "Workflow automation (n8n / Make / Zapier)", "why_it_matters": "This is the actual job: wiring triggers, actions and error handling.", "prerequisites": "step 1", "effort": "~2 weeks (estimate)", "free_resources": ["https://docs.n8n.io", "https://zapier.com/learn"], "project": "Ship one working automation that survives a node failure with a retry."},
+        {"step": 3, "skill": "APIs & HTTP basics", "why_it_matters": "Half of all automation work is reading an API's documentation and headers.", "prerequisites": "step 2", "effort": "~1 week (estimate)", "free_resources": ["https://www.freecodecamp.org/news/category/api/"], "project": "Call a public API from a workflow and handle its rate limit."},
+        {"step": 4, "skill": "LLM APIs & prompt design", "why_it_matters": "Adds the AI layer clients now expect: classification, drafting, extraction.", "prerequisites": "step 3", "effort": "~2 weeks (estimate)", "free_resources": ["https://platform.openai.com/docs", "https://ai.google.dev/gemini-api/docs"], "project": "Add an AI step to your step-2 automation that fails safely when the API is down."},
+        {"step": 5, "skill": "Agents & MCP", "why_it_matters": "The current frontier of automation: tools the model can call, safely.", "prerequisites": "step 4", "effort": "~3 weeks (estimate)", "free_resources": ["https://modelcontextprotocol.io", "https://huggingface.co/learn/agents-course"], "project": "Give an agent two tools and a guardrail; prove the guardrail holds."},
+        {"step": 6, "skill": "Deployment & monitoring", "why_it_matters": "A client's automation that silently dies is worse than no automation.", "prerequisites": "step 2", "effort": "~1 week (estimate)", "free_resources": ["https://docs.github.com/en/actions"], "project": "Run your automation on a schedule with alerting on failure."}
+      ]
+    },
+    {
+      "id": "ai-engineer",
+      "role": "AI / LLM engineer",
+      "why": "Builds the products themselves; the deepest technical path.",
+      "path": [
+        {"step": 1, "skill": "Python & Git", "why_it_matters": "The lingua franca of AI work and the version control every team assumes.", "prerequisites": "none", "effort": "~4 weeks (estimate)", "free_resources": ["https://www.freecodecamp.org/learn/scientific-computing-with-python/", "https://git-scm.com/book"], "project": "A small CLI tool on GitHub with a README and issues."},
+        {"step": 2, "skill": "ML fundamentals", "why_it_matters": "You will debug models, not just call them.", "prerequisites": "step 1", "effort": "~8 weeks (estimate)", "free_resources": ["https://course.fast.ai", "https://developers.google.com/machine-learning/crash-course"], "project": "Train, evaluate and error-analyse one classifier on real data."},
+        {"step": 3, "skill": "LLM APIs & context engineering", "why_it_matters": "Most production AI is retrieval plus careful context, not training.", "prerequisites": "step 1", "effort": "~2 weeks (estimate)", "free_resources": ["https://huggingface.co/learn/llm-course"], "project": "Build a structured-output pipeline with schema validation."},
+        {"step": 4, "skill": "Embeddings, vector search & RAG", "why_it_matters": "The dominant enterprise pattern; interviews probe it hard.", "prerequisites": "step 3", "effort": "~3 weeks (estimate)", "free_resources": ["https://huggingface.co/learn/llm-course"], "project": "RAG over one honest document set, with a measured retrieval hit rate."},
+        {"step": 5, "skill": "Agents & tool calling", "why_it_matters": "Products increasingly act, not just answer.", "prerequisites": "step 4", "effort": "~3 weeks (estimate)", "free_resources": ["https://huggingface.co/learn/agents-course", "https://modelcontextprotocol.io"], "project": "An agent that completes a task with two tools and logs every action."},
+        {"step": 6, "skill": "Evaluation & observability", "why_it_matters": "The skill that separates seniors: proving the system works and detecting drift.", "prerequisites": "step 4", "effort": "~2 weeks (estimate)", "free_resources": ["https://huggingface.co/learn/llm-course"], "project": "An eval set of 50 cases with an automated score and a regression gate."}
+      ]
+    },
+    {
+      "id": "prompt-engineer",
+      "role": "Prompt / context engineer",
+      "why": "Smallest credible portfolio; quality bar is now evaluation, not clever phrasing.",
+      "path": [
+        {"step": 1, "skill": "Writing & structured thinking", "why_it_matters": "Prompts are specs; ambiguity is the bug.", "prerequisites": "none", "effort": "ongoing", "free_resources": ["any style guide; practise rewriting vague requests as testable specs"], "project": "Rewrite ten vague user requests as precise, testable prompts."},
+        {"step": 2, "skill": "One model API, deeply", "why_it_matters": "Depth in one provider transfers; breadth without depth does not.", "prerequisites": "step 1", "effort": "~2 weeks (estimate)", "free_resources": ["https://ai.google.dev/gemini-api/docs", "https://platform.openai.com/docs"], "project": "A prompt library with version history for one real task."},
+        {"step": 3, "skill": "Evaluation", "why_it_matters": "A prompt without a test suite is an opinion.", "prerequisites": "step 2", "effort": "~2 weeks (estimate)", "free_resources": ["https://huggingface.co/learn/llm-course"], "project": "Score 50 outputs blind and show before/after on a prompt change."}
+      ]
+    },
+    {
+      "id": "ai-product",
+      "role": "AI product & operations",
+      "why": "For people closer to business than code; owns what gets built and whether it lands.",
+      "path": [
+        {"step": 1, "skill": "AI literacy (no code)", "why_it_matters": "You cannot scope what you cannot explain.", "prerequisites": "none", "effort": "~2 weeks (estimate)", "free_resources": ["https://www.elementsofai.com"], "project": "Explain one model's limits to a non-technical colleague in five minutes."},
+        {"step": 2, "skill": "Data & metrics", "why_it_matters": "Product decisions are measurement decisions.", "prerequisites": "step 1", "effort": "~3 weeks (estimate)", "free_resources": ["any SQL basics course; spreadsheet analytics"], "project": "Define three metrics for an AI feature and instrument them."},
+        {"step": 3, "skill": "Workflow automation basics", "why_it_matters": "Ops-heavy roles live in n8n/Make land.", "prerequisites": "step 1", "effort": "~2 weeks (estimate)", "free_resources": ["https://docs.n8n.io"], "project": "Automate one internal reporting chore end to end."},
+        {"step": 4, "skill": "Safety, privacy & vendor evaluation", "why_it_matters": "This role signs the risk decisions.", "prerequisites": "step 2", "effort": "~2 weeks (estimate)", "free_resources": ["provider data-use terms; your jurisdiction's guidance"], "project": "A one-page vendor assessment: data flows, retention, fallback."}
+      ]
+    }
+  ]
+}
