@@ -112,7 +112,7 @@ async function boot(){
  catch(e){console.error(e);return;}
  const stamp=$("#stamp");if(stamp)stamp.textContent="Updated "+dt(DATA.site&&DATA.site.updated_at||DATA.updated_at);
  const page=document.body.dataset.page;
- if(page==="home"){try{DISC=await getJSON("data/discoveries.json");}catch(e){try{DISC=await getJSON("data/tools.json");}catch(e2){}}renderHome();}
+ if(page==="home"){try{DISC=await getJSON("data/tools.json");}catch(e){}renderHome();}
  if(page==="article")renderArticle();
  if(page==="section")renderSection();
  if(page==="archive")renderArchive();
