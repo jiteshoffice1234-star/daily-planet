@@ -1,0 +1,734 @@
+{
+  "source": {
+    "name": "Hugging Face public models API (official) + editorial verification",
+    "access": "https://huggingface.co/api/models - official public API, no key required",
+    "note": "items[] = editorial baseline pending verification; recent[] = automated detections from the official Hugging Face API (public, no key)"
+  },
+  "updated_at": "2027-01-01T23:50:09.312Z",
+  "note": "Baseline rows seeded from public knowledge as historical records pending per-row verification. Automated runs append newly detected releases with source URLs.",
+  "items": [
+    {
+      "id": "openai-gpt-4o",
+      "name": "GPT-4o",
+      "org": "OpenAI",
+      "type": "closed",
+      "kind": "LLM + multimodal",
+      "context": "128k tokens",
+      "api": true,
+      "license": "proprietary",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://openai.com"
+      ]
+    },
+    {
+      "id": "anthropic-claude-line",
+      "name": "Claude (current generation)",
+      "org": "Anthropic",
+      "type": "closed",
+      "kind": "LLM + multimodal",
+      "api": true,
+      "license": "proprietary",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://www.anthropic.com"
+      ]
+    },
+    {
+      "id": "google-gemini-line",
+      "name": "Gemini (current generation)",
+      "org": "Google DeepMind",
+      "type": "closed",
+      "kind": "LLM + multimodal",
+      "api": true,
+      "license": "proprietary",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://deepmind.google"
+      ]
+    },
+    {
+      "id": "meta-llama-line",
+      "name": "Llama (open-weights line)",
+      "org": "Meta",
+      "type": "open-weights",
+      "kind": "LLM",
+      "api": false,
+      "license": "Llama community licence",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://ai.meta.com"
+      ]
+    },
+    {
+      "id": "deepseek-r1-line",
+      "name": "DeepSeek-R1 (open-weights reasoning line)",
+      "org": "DeepSeek",
+      "type": "open-weights",
+      "kind": "reasoning LLM",
+      "api": true,
+      "license": "MIT (weights)",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://github.com/deepseek-ai"
+      ]
+    },
+    {
+      "id": "mistral-line",
+      "name": "Mistral (open + commercial line)",
+      "org": "Mistral AI",
+      "type": "mixed",
+      "kind": "LLM",
+      "api": true,
+      "license": "mixed",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://mistral.ai"
+      ]
+    },
+    {
+      "id": "qwen-line",
+      "name": "Qwen (open-weights line)",
+      "org": "Alibaba (Qwen)",
+      "type": "open-weights",
+      "kind": "LLM + multimodal",
+      "api": true,
+      "license": "Apache-2.0 / Qwen licence (varies)",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://qwen.ai"
+      ]
+    },
+    {
+      "id": "nvidia-nemotron",
+      "name": "Nemotron (open-weights line)",
+      "org": "NVIDIA",
+      "type": "open-weights",
+      "kind": "LLM",
+      "api": false,
+      "license": "NVIDIA open model licence",
+      "first_recorded": "2027-01-01T17:30:00Z",
+      "last_checked": "2027-01-01T17:30:00Z",
+      "status": "historical",
+      "sources": [
+        "https://huggingface.co/nvidia"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "id": "TOTS-SLM/Tots-97M-Base",
+      "org": "TOTS-SLM",
+      "name": "Tots-97M-Base",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T23:50:01.000Z",
+      "created": "2027-01-01T23:38:05.000Z",
+      "url": "https://huggingface.co/TOTS-SLM/Tots-97M-Base",
+      "detected_at": "2027-01-01T23:50:09.311Z"
+    },
+    {
+      "id": "grqs/aclc",
+      "org": "grqs",
+      "name": "aclc",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:49:57.000Z",
+      "created": "2026-12-10T15:09:35.000Z",
+      "url": "https://huggingface.co/grqs/aclc",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "Swamini21/fomc-roberta-base-banks",
+      "org": "Swamini21",
+      "name": "fomc-roberta-base-banks",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:49:55.000Z",
+      "created": "2027-01-01T23:49:55.000Z",
+      "url": "https://huggingface.co/Swamini21/fomc-roberta-base-banks",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "mradermacher/MonsterForge-v1-4b-i1-GGUF",
+      "org": "mradermacher",
+      "name": "MonsterForge-v1-4b-i1-GGUF",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:49:48.000Z",
+      "created": "2027-01-01T23:39:17.000Z",
+      "url": "https://huggingface.co/mradermacher/MonsterForge-v1-4b-i1-GGUF",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "foliokestrel/folio-french-gazette-ocr",
+      "org": "foliokestrel",
+      "name": "folio-french-gazette-ocr",
+      "pipeline_tag": "image-to-text",
+      "last_modified": "2027-01-01T23:49:38.000Z",
+      "created": "2027-01-01T23:49:04.000Z",
+      "url": "https://huggingface.co/foliokestrel/folio-french-gazette-ocr",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "karwin7664/XQ-Muse-Glimmer-1.5-30B-Uncensored-BXQ-NVFP4",
+      "org": "karwin7664",
+      "name": "XQ-Muse-Glimmer-1.5-30B-Uncensored-BXQ-NVFP4",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:49:37.000Z",
+      "created": "2027-01-01T23:49:37.000Z",
+      "url": "https://huggingface.co/karwin7664/XQ-Muse-Glimmer-1.5-30B-Uncensored-BXQ-NVFP4",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "desirealai/Krea2_actions",
+      "org": "desirealai",
+      "name": "Krea2_actions",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:49:32.000Z",
+      "created": "2027-01-01T23:16:56.000Z",
+      "url": "https://huggingface.co/desirealai/Krea2_actions",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "karwin7664/XQ-Muse-Glimmer-1.5-30B-Uncensored-ATXQ-T4F",
+      "org": "karwin7664",
+      "name": "XQ-Muse-Glimmer-1.5-30B-Uncensored-ATXQ-T4F",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T23:49:32.000Z",
+      "created": "2027-01-01T23:46:49.000Z",
+      "url": "https://huggingface.co/karwin7664/XQ-Muse-Glimmer-1.5-30B-Uncensored-ATXQ-T4F",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "0xemkey/smolvlm-500m-grpo",
+      "org": "0xemkey",
+      "name": "smolvlm-500m-grpo",
+      "pipeline_tag": "image-text-to-text",
+      "last_modified": "2027-01-01T23:49:28.000Z",
+      "created": "2027-01-01T23:09:02.000Z",
+      "url": "https://huggingface.co/0xemkey/smolvlm-500m-grpo",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "0xemkey/mujoco-vla-grpo",
+      "org": "0xemkey",
+      "name": "mujoco-vla-grpo",
+      "pipeline_tag": "image-text-to-text",
+      "last_modified": "2027-01-01T23:49:14.000Z",
+      "created": "2027-01-01T23:01:04.000Z",
+      "url": "https://huggingface.co/0xemkey/mujoco-vla-grpo",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "FrugalSDCPP/Wan2.2-14B-INT8-INT4",
+      "org": "FrugalSDCPP",
+      "name": "Wan2.2-14B-INT8-INT4",
+      "pipeline_tag": "image-to-video",
+      "last_modified": "2027-01-01T23:48:55.000Z",
+      "created": "2027-01-01T22:57:02.000Z",
+      "url": "https://huggingface.co/FrugalSDCPP/Wan2.2-14B-INT8-INT4",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "Goskrtiy/519a182aa55a4cd0",
+      "org": "Goskrtiy",
+      "name": "519a182aa55a4cd0",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:51.000Z",
+      "created": "2027-01-01T09:02:11.000Z",
+      "url": "https://huggingface.co/Goskrtiy/519a182aa55a4cd0",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "freriadoc/Qwen4-35B-A3B-Avalon-KF4-GGUF",
+      "org": "freriadoc",
+      "name": "Qwen4-35B-A3B-Avalon-KF4-GGUF",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:46.000Z",
+      "created": "2027-01-01T23:46:01.000Z",
+      "url": "https://huggingface.co/freriadoc/Qwen4-35B-A3B-Avalon-KF4-GGUF",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "abbuibuibui/Belial-Lora",
+      "org": "abbuibuibui",
+      "name": "Belial-Lora",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:45.000Z",
+      "created": "2027-01-01T23:48:45.000Z",
+      "url": "https://huggingface.co/abbuibuibui/Belial-Lora",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "DylpickleResearch/Agnes-3.1-Flash-W4A16-AutoRound-GDN4",
+      "org": "DylpickleResearch",
+      "name": "Agnes-3.1-Flash-W4A16-AutoRound-GDN4",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:44.000Z",
+      "created": "2027-01-01T21:31:24.000Z",
+      "url": "https://huggingface.co/DylpickleResearch/Agnes-3.1-Flash-W4A16-AutoRound-GDN4",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "rjevans/Muse-Glimmer-1.5-30B-NVFP4",
+      "org": "rjevans",
+      "name": "Muse-Glimmer-1.5-30B-NVFP4",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:44.000Z",
+      "created": "2027-01-01T23:47:37.000Z",
+      "url": "https://huggingface.co/rjevans/Muse-Glimmer-1.5-30B-NVFP4",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "MaLA-LM/FineOPUS-Bilingual",
+      "org": "MaLA-LM",
+      "name": "FineOPUS-Bilingual",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T23:48:41.000Z",
+      "created": "2026-12-31T14:12:57.000Z",
+      "url": "https://huggingface.co/MaLA-LM/FineOPUS-Bilingual",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "Wyvek/MiniCPM-o-5_5-NVFP4",
+      "org": "Wyvek",
+      "name": "MiniCPM-o-5_5-NVFP4",
+      "pipeline_tag": "any-to-any",
+      "last_modified": "2027-01-01T23:48:41.000Z",
+      "created": "2027-01-01T23:41:11.000Z",
+      "url": "https://huggingface.co/Wyvek/MiniCPM-o-5_5-NVFP4",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "d4oit/tiny-cats-model",
+      "org": "d4oit",
+      "name": "tiny-cats-model",
+      "pipeline_tag": "image-classification",
+      "last_modified": "2027-01-01T23:48:36.000Z",
+      "created": "2026-02-25T18:29:52.000Z",
+      "url": "https://huggingface.co/d4oit/tiny-cats-model",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "DatPySci/MyModels",
+      "org": "DatPySci",
+      "name": "MyModels",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:36.000Z",
+      "created": "2026-12-24T22:26:38.000Z",
+      "url": "https://huggingface.co/DatPySci/MyModels",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "mradermacher/Tomos-9B-GGUF",
+      "org": "mradermacher",
+      "name": "Tomos-9B-GGUF",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:31.000Z",
+      "created": "2027-01-01T23:16:38.000Z",
+      "url": "https://huggingface.co/mradermacher/Tomos-9B-GGUF",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "Nibjorg/thewhisper-large-v3-turbo-mlx",
+      "org": "Nibjorg",
+      "name": "thewhisper-large-v3-turbo-mlx",
+      "pipeline_tag": "automatic-speech-recognition",
+      "last_modified": "2027-01-01T23:48:31.000Z",
+      "created": "2027-01-01T23:48:13.000Z",
+      "url": "https://huggingface.co/Nibjorg/thewhisper-large-v3-turbo-mlx",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "Arko007/Zenyx-Sangam-Base",
+      "org": "Arko007",
+      "name": "Zenyx-Sangam-Base",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:26.000Z",
+      "created": "2026-12-24T07:47:15.000Z",
+      "url": "https://huggingface.co/Arko007/Zenyx-Sangam-Base",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "lzc0525/K13-Qwen3.5-9B-Nemotron",
+      "org": "lzc0525",
+      "name": "K13-Qwen3.5-9B-Nemotron",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:48:04.000Z",
+      "created": "2026-12-27T18:04:45.000Z",
+      "url": "https://huggingface.co/lzc0525/K13-Qwen3.5-9B-Nemotron",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "L3Digital/Agnes-3.1-Pro-DERISKED-NVFP4-DQ8-MTP-Basalt-Extended",
+      "org": "L3Digital",
+      "name": "Agnes-3.1-Pro-DERISKED-NVFP4-DQ8-MTP-Basalt-Extended",
+      "pipeline_tag": "image-text-to-text",
+      "last_modified": "2027-01-01T23:48:00.000Z",
+      "created": "2027-01-01T23:38:05.000Z",
+      "url": "https://huggingface.co/L3Digital/Agnes-3.1-Pro-DERISKED-NVFP4-DQ8-MTP-Basalt-Extended",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "isakeDev/qz-godot-helper-1b-stage3",
+      "org": "isakeDev",
+      "name": "qz-godot-helper-1b-stage3",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:47:59.000Z",
+      "created": "2027-01-01T20:48:31.000Z",
+      "url": "https://huggingface.co/isakeDev/qz-godot-helper-1b-stage3",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "mradermacher/Carissime-Flash-35B-A3B-E20B-i1-GGUF",
+      "org": "mradermacher",
+      "name": "Carissime-Flash-35B-A3B-E20B-i1-GGUF",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:47:40.000Z",
+      "created": "2027-01-01T19:21:50.000Z",
+      "url": "https://huggingface.co/mradermacher/Carissime-Flash-35B-A3B-E20B-i1-GGUF",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "MrGaris/TionAI-340M",
+      "org": "MrGaris",
+      "name": "TionAI-340M",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T23:47:31.000Z",
+      "created": "2026-11-21T21:39:26.000Z",
+      "url": "https://huggingface.co/MrGaris/TionAI-340M",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "PGRG/Qwen3-8B-SFT-FinQA-Joint-seed42",
+      "org": "PGRG",
+      "name": "Qwen3-8B-SFT-FinQA-Joint-seed42",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T23:47:27.000Z",
+      "created": "2027-01-01T23:38:37.000Z",
+      "url": "https://huggingface.co/PGRG/Qwen3-8B-SFT-FinQA-Joint-seed42",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "mesh-network/mesh-rodadas",
+      "org": "mesh-network",
+      "name": "mesh-rodadas",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:47:23.000Z",
+      "created": "2026-12-31T22:50:53.000Z",
+      "url": "https://huggingface.co/mesh-network/mesh-rodadas",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "Pulseandthread/dual-encoder-audio-qwen4-35b-a3b-en",
+      "org": "Pulseandthread",
+      "name": "dual-encoder-audio-qwen4-35b-a3b-en",
+      "pipeline_tag": "audio-text-to-text",
+      "last_modified": "2027-01-01T23:47:23.000Z",
+      "created": "2027-01-01T20:41:04.000Z",
+      "url": "https://huggingface.co/Pulseandthread/dual-encoder-audio-qwen4-35b-a3b-en",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "MrGaris/TionAI-340M-train",
+      "org": "MrGaris",
+      "name": "TionAI-340M-train",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:47:14.000Z",
+      "created": "2026-11-21T21:39:25.000Z",
+      "url": "https://huggingface.co/MrGaris/TionAI-340M-train",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "sangyon/oss",
+      "org": "sangyon",
+      "name": "oss",
+      "pipeline_tag": "reinforcement-learning",
+      "last_modified": "2027-01-01T23:47:10.000Z",
+      "created": "2026-12-19T13:15:57.000Z",
+      "url": "https://huggingface.co/sangyon/oss",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "mradermacher/Mini-Mixtral-v0.2-GGUF",
+      "org": "mradermacher",
+      "name": "Mini-Mixtral-v0.2-GGUF",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:47:01.000Z",
+      "created": "2024-11-06T08:29:11.000Z",
+      "url": "https://huggingface.co/mradermacher/Mini-Mixtral-v0.2-GGUF",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "PhucDucAnhNguyen/assistant_env_unimetric",
+      "org": "PhucDucAnhNguyen",
+      "name": "assistant_env_unimetric",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:46:52.000Z",
+      "created": "2027-01-01T12:52:28.000Z",
+      "url": "https://huggingface.co/PhucDucAnhNguyen/assistant_env_unimetric",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "PhucDucAnhNguyen/assistant_env_marginalized-bundle-adjustment",
+      "org": "PhucDucAnhNguyen",
+      "name": "assistant_env_marginalized-bundle-adjustment",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:46:51.000Z",
+      "created": "2027-01-01T05:40:43.000Z",
+      "url": "https://huggingface.co/PhucDucAnhNguyen/assistant_env_marginalized-bundle-adjustment",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "PhucDucAnhNguyen/assistant_env_gravity-averaging",
+      "org": "PhucDucAnhNguyen",
+      "name": "assistant_env_gravity-averaging",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T23:46:50.000Z",
+      "created": "2027-01-01T16:44:29.000Z",
+      "url": "https://huggingface.co/PhucDucAnhNguyen/assistant_env_gravity-averaging",
+      "detected_at": "2027-01-01T23:50:09.312Z"
+    },
+    {
+      "id": "mradermacher/Catgirl_Assistant_30B-GGUF",
+      "org": "mradermacher",
+      "name": "Catgirl_Assistant_30B-GGUF",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:31:08.000Z",
+      "created": "2027-01-01T17:02:47.000Z",
+      "url": "https://huggingface.co/mradermacher/Catgirl_Assistant_30B-GGUF",
+      "detected_at": "2027-01-01T17:31:11.264Z"
+    },
+    {
+      "id": "SplashyNA/kyedae",
+      "org": "SplashyNA",
+      "name": "kyedae",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:58.000Z",
+      "created": "2027-01-01T17:30:27.000Z",
+      "url": "https://huggingface.co/SplashyNA/kyedae",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "FALConnnn/gemma-3-1b-hi-translit-lora",
+      "org": "FALConnnn",
+      "name": "gemma-3-1b-hi-translit-lora",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:56.000Z",
+      "created": "2027-01-01T17:30:56.000Z",
+      "url": "https://huggingface.co/FALConnnn/gemma-3-1b-hi-translit-lora",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Xylolabs/Qwen3.5-0.8B-EXL3-8.0bpw",
+      "org": "Xylolabs",
+      "name": "Qwen3.5-0.8B-EXL3-8.0bpw",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:55.000Z",
+      "created": "2027-01-01T17:19:27.000Z",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-8.0bpw",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "longstnguyen/step-dpo-logic-lora",
+      "org": "longstnguyen",
+      "name": "step-dpo-logic-lora",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:53.000Z",
+      "created": "2026-12-28T08:50:30.000Z",
+      "url": "https://huggingface.co/longstnguyen/step-dpo-logic-lora",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Xylolabs/Qwen3.5-0.8B-EXL3-7.0bpw",
+      "org": "Xylolabs",
+      "name": "Qwen3.5-0.8B-EXL3-7.0bpw",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:53.000Z",
+      "created": "2027-01-01T17:19:02.000Z",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-7.0bpw",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "bambezius/vjepa-base256-label-experiments",
+      "org": "bambezius",
+      "name": "vjepa-base256-label-experiments",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:52.000Z",
+      "created": "2026-12-04T22:57:25.000Z",
+      "url": "https://huggingface.co/bambezius/vjepa-base256-label-experiments",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Xylolabs/Qwen3.5-0.8B-EXL3-6.0bpw",
+      "org": "Xylolabs",
+      "name": "Qwen3.5-0.8B-EXL3-6.0bpw",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:50.000Z",
+      "created": "2027-01-01T17:18:26.000Z",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-6.0bpw",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Xylolabs/Qwen3.5-0.8B-EXL3-5.0bpw",
+      "org": "Xylolabs",
+      "name": "Qwen3.5-0.8B-EXL3-5.0bpw",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:48.000Z",
+      "created": "2027-01-01T17:17:50.000Z",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-5.0bpw",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "acidoom/Inkling2_Loop_Challange",
+      "org": "acidoom",
+      "name": "Inkling2_Loop_Challange",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:46.000Z",
+      "created": "2026-12-04T08:21:58.000Z",
+      "url": "https://huggingface.co/acidoom/Inkling2_Loop_Challange",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Xylolabs/Qwen3.5-0.8B-EXL3-4.0bpw",
+      "org": "Xylolabs",
+      "name": "Qwen3.5-0.8B-EXL3-4.0bpw",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:46.000Z",
+      "created": "2027-01-01T17:17:13.000Z",
+      "url": "https://huggingface.co/Xylolabs/Qwen3.5-0.8B-EXL3-4.0bpw",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "paragpatil9/dpdp-ner-indian-pii",
+      "org": "paragpatil9",
+      "name": "dpdp-ner-indian-pii",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:46.000Z",
+      "created": "2027-01-01T17:30:45.000Z",
+      "url": "https://huggingface.co/paragpatil9/dpdp-ner-indian-pii",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Bandhav-main-dev/bert-finetuned-ner",
+      "org": "Bandhav-main-dev",
+      "name": "bert-finetuned-ner",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:45.000Z",
+      "created": "2027-01-01T17:17:02.000Z",
+      "url": "https://huggingface.co/Bandhav-main-dev/bert-finetuned-ner",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "HirCoir/piper-checkpoint-es-mx-sol",
+      "org": "HirCoir",
+      "name": "piper-checkpoint-es-mx-sol",
+      "pipeline_tag": "text-to-audio",
+      "last_modified": "2027-01-01T17:30:43.000Z",
+      "created": "2026-12-27T05:33:37.000Z",
+      "url": "https://huggingface.co/HirCoir/piper-checkpoint-es-mx-sol",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "devika-tiwari/gpt2_small_expandedbabyLM_v2_100M_question_0percent_43",
+      "org": "devika-tiwari",
+      "name": "gpt2_small_expandedbabyLM_v2_100M_question_0percent_43",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:41.000Z",
+      "created": "2027-01-01T17:30:41.000Z",
+      "url": "https://huggingface.co/devika-tiwari/gpt2_small_expandedbabyLM_v2_100M_question_0percent_43",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "jeffasante/cellm-models",
+      "org": "jeffasante",
+      "name": "cellm-models",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:34.000Z",
+      "created": "2026-04-07T17:19:58.000Z",
+      "url": "https://huggingface.co/jeffasante/cellm-models",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "cAlle12/Melker-1.0-GGUF",
+      "org": "cAlle12",
+      "name": "Melker-1.0-GGUF",
+      "pipeline_tag": "text-generation",
+      "last_modified": "2027-01-01T17:30:33.000Z",
+      "created": "2027-01-01T16:19:05.000Z",
+      "url": "https://huggingface.co/cAlle12/Melker-1.0-GGUF",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "hamzah0asadullah/MOSS-Image-heal-GGUF",
+      "org": "hamzah0asadullah",
+      "name": "MOSS-Image-heal-GGUF",
+      "pipeline_tag": "text-to-image",
+      "last_modified": "2027-01-01T17:30:31.000Z",
+      "created": "2027-01-01T17:17:47.000Z",
+      "url": "https://huggingface.co/hamzah0asadullah/MOSS-Image-heal-GGUF",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "jeweled/River-1-EXLR8-Discovery",
+      "org": "jeweled",
+      "name": "River-1-EXLR8-Discovery",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:27.000Z",
+      "created": "2027-01-01T15:32:43.000Z",
+      "url": "https://huggingface.co/jeweled/River-1-EXLR8-Discovery",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "stone404x7/distilbert-agnews",
+      "org": "stone404x7",
+      "name": "distilbert-agnews",
+      "pipeline_tag": "text-classification",
+      "last_modified": "2027-01-01T17:30:27.000Z",
+      "created": "2027-01-01T16:29:02.000Z",
+      "url": "https://huggingface.co/stone404x7/distilbert-agnews",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "OutrCore/outrcore-marketplace-sealed-packages",
+      "org": "OutrCore",
+      "name": "outrcore-marketplace-sealed-packages",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:20.000Z",
+      "created": "2026-12-27T21:43:37.000Z",
+      "url": "https://huggingface.co/OutrCore/outrcore-marketplace-sealed-packages",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Jinofy-corp-interne/joraMindMini-1.0-500M-Base",
+      "org": "Jinofy-corp-interne",
+      "name": "joraMindMini-1.0-500M-Base",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:17.000Z",
+      "created": "2026-11-13T12:50:01.000Z",
+      "url": "https://huggingface.co/Jinofy-corp-interne/joraMindMini-1.0-500M-Base",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    },
+    {
+      "id": "Savoxism/coprior-sitb-400k",
+      "org": "Savoxism",
+      "name": "coprior-sitb-400k",
+      "pipeline_tag": null,
+      "last_modified": "2027-01-01T17:30:13.000Z",
+      "created": "2026-12-25T18:47:45.000Z",
+      "url": "https://huggingface.co/Savoxism/coprior-sitb-400k",
+      "detected_at": "2027-01-01T17:31:11.265Z"
+    }
+  ]
+}

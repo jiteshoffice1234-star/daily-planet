@@ -1,0 +1,33 @@
+{
+  "source": {
+    "name": "editorial pipeline (no permitted free public internship API identified; entries enter via editorial review only)",
+    "access": "n/a - manual/editorial"
+  },
+  "updated_at": "2027-01-01T17:30:00Z",
+  "note": "Statuses are computed from deadlines and last_verified. Nothing here is auto-scraped; each entry must carry its original source URL.",
+  "items": [
+    {
+      "id": "sample-internship-1",
+      "company": "Sample Company",
+      "title": "AI Operations Intern (sample row)",
+      "location": "Remote",
+      "work_mode": "remote",
+      "paid": "paid (sample figure)",
+      "deadline": null,
+      "experience": "entry",
+      "skills": [
+        "prompting",
+        "spreadsheets"
+      ],
+      "apply_url": "",
+      "source": {
+        "label": "sample",
+        "url": ""
+      },
+      "first_discovered": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "status": "UNVERIFIED",
+      "sample": true
+    }
+  ]
+}

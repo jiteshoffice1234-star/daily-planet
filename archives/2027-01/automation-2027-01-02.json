@@ -1,0 +1,489 @@
+{
+  "source": {
+    "name": "GitHub Search API (public, unauthenticated)",
+    "access": "https://api.github.com/search/repositories - subject to GitHub rate limits; new MCP-server-topic repos in the last 14 days"
+  },
+  "updated_at": "2027-01-01T23:50:10.374Z",
+  "items": [
+    {
+      "id": "gh-KineticSoftware/Chordly",
+      "repo": "KineticSoftware/Chordly",
+      "title": "KineticSoftware/Chordly",
+      "summary": "An MCP server for Discord with 70 tools. Every tool declares the exact Discord permissions it needs; the bot never needs Administrator.",
+      "url": "https://github.com/KineticSoftware/Chordly",
+      "stars": 2,
+      "created_at": "2026-12-20T02:38:38Z",
+      "pushed_at": "2027-01-01T23:50:06Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/KineticSoftware/Chordly"
+      }
+    },
+    {
+      "id": "gh-DamianTarnowski/druk",
+      "repo": "DamianTarnowski/druk",
+      "title": "DamianTarnowski/druk",
+      "summary": "PDF, Word and PNG files for .NET in plain C#: invoices, contracts, letters and reports. No dependencies, NativeAOT, PDF/A, PDF/UA, signatures, tracked changes, and tools for language models.",
+      "url": "https://github.com/DamianTarnowski/druk",
+      "stars": 0,
+      "created_at": "2026-12-30T18:16:38Z",
+      "pushed_at": "2027-01-01T23:50:04Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/DamianTarnowski/druk"
+      }
+    },
+    {
+      "id": "gh-StewartScottRogers/ScOWL",
+      "repo": "StewartScottRogers/ScOWL",
+      "title": "StewartScottRogers/ScOWL",
+      "summary": "Ask your database questions by what its data means: SPARQL over an OWL ontology with R2RML links to SQL Server, PostgreSQL, MySQL, MariaDB, Oracle, Firebird, DuckDB and SQLite. Read-only. Command line, .NET API and MCP server.",
+      "url": "https://github.com/StewartScottRogers/ScOWL",
+      "stars": 1,
+      "created_at": "2026-12-27T05:44:21Z",
+      "pushed_at": "2027-01-01T23:50:04Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/StewartScottRogers/ScOWL"
+      }
+    },
+    {
+      "id": "gh-founden-bot/nursingjobs-now-plugin",
+      "repo": "founden-bot/nursingjobs-now-plugin",
+      "title": "founden-bot/nursingjobs-now-plugin",
+      "summary": "Free, keyless, read-only MCP plugin for Cursor, Claude Code, Codex, and Grok: live 2027 US nursing jobs, hospital wages vs travel stipends across RN, LPN, NP, CRNA, and CNA.",
+      "url": "https://github.com/founden-bot/nursingjobs-now-plugin",
+      "stars": 0,
+      "created_at": "2027-01-01T23:48:15Z",
+      "pushed_at": "2027-01-01T23:49:32Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/nursingjobs-now-plugin"
+      }
+    },
+    {
+      "id": "gh-Shoresh613/refine-mcp",
+      "repo": "Shoresh613/refine-mcp",
+      "title": "Shoresh613/refine-mcp",
+      "summary": "MCP server that lets AI agents clean data in OpenRefine through typed, previewable and undoable steps",
+      "url": "https://github.com/Shoresh613/refine-mcp",
+      "stars": 0,
+      "created_at": "2026-12-27T20:59:30Z",
+      "pushed_at": "2027-01-01T23:50:01Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Shoresh613/refine-mcp"
+      }
+    },
+    {
+      "id": "gh-founden-bot/buymacbook-plugin",
+      "repo": "founden-bot/buymacbook-plugin",
+      "title": "founden-bot/buymacbook-plugin",
+      "summary": "BuyMacbook.co plugin for Grok, Grok Bot, Cursor, and Claude: live MacBook street prices across 23 countries, M1-M5 specs, total cost of ownership, and app compatibility. Keyless, read-only MCP.",
+      "url": "https://github.com/founden-bot/buymacbook-plugin",
+      "stars": 0,
+      "created_at": "2026-12-31T08:15:56Z",
+      "pushed_at": "2027-01-01T23:48:03Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/buymacbook-plugin"
+      }
+    },
+    {
+      "id": "gh-thegreystone/tigerteam-mcp",
+      "repo": "thegreystone/tigerteam-mcp",
+      "title": "thegreystone/tigerteam-mcp",
+      "summary": "Zero-config MCP server for coordinating a multi-agent AI tiger team across shells, harnesses, models, and LAN machines with role-owned plans.",
+      "url": "https://github.com/thegreystone/tigerteam-mcp",
+      "stars": 0,
+      "created_at": "2026-12-20T22:54:39Z",
+      "pushed_at": "2027-01-01T23:46:22Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/thegreystone/tigerteam-mcp"
+      }
+    },
+    {
+      "id": "gh-seunggabi/second-brain-github",
+      "repo": "seunggabi/second-brain-github",
+      "title": "seunggabi/second-brain-github",
+      "summary": "Your AI memory, version-controlled: see what an AI changed, and take it back",
+      "url": "https://github.com/seunggabi/second-brain-github",
+      "stars": 2,
+      "created_at": "2026-12-30T13:32:41Z",
+      "pushed_at": "2027-01-01T23:48:50Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/seunggabi/second-brain-github"
+      }
+    },
+    {
+      "id": "gh-Kiarash-Sanei/pixel-planner",
+      "repo": "Kiarash-Sanei/pixel-planner",
+      "title": "Kiarash-Sanei/pixel-planner",
+      "summary": "Private daily planner, diary and mood tracker that AI agents can use through MCP. Next.js, Django and Postgres on Vercel. Inspired by Mood Pixels by TaiOne.",
+      "url": "https://github.com/Kiarash-Sanei/pixel-planner",
+      "stars": 0,
+      "created_at": "2026-12-31T10:04:45Z",
+      "pushed_at": "2027-01-01T23:45:28Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Kiarash-Sanei/pixel-planner"
+      }
+    },
+    {
+      "id": "gh-SergioZ3R0/pageport",
+      "repo": "SergioZ3R0/pageport",
+      "title": "SergioZ3R0/pageport",
+      "summary": "Plain-text Markdown notes in your own Google Drive. Android, Windows, Linux, macOS, task board, profiles, MCP server.",
+      "url": "https://github.com/SergioZ3R0/pageport",
+      "stars": 1,
+      "created_at": "2026-12-29T18:36:44Z",
+      "pushed_at": "2027-01-01T23:44:21Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/SergioZ3R0/pageport"
+      }
+    },
+    {
+      "id": "gh-anishpatelyaadada/market-pilot",
+      "repo": "anishpatelyaadada/market-pilot",
+      "title": "anishpatelyaadada/market-pilot",
+      "summary": "30 open-source AI marketing skills (mp-*) + zero-dependency MCP servers & Python tools for ANY business—from mom-and-pop shops to e-commerce brands, B2B startups, agencies, and enterprise firms. Works with Claude, ChatGPT, Gemini, Codex, Cursor, and ",
+      "url": "https://github.com/anishpatelyaadada/market-pilot",
+      "stars": 2,
+      "created_at": "2026-12-30T21:23:35Z",
+      "pushed_at": "2027-01-01T23:44:25Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/anishpatelyaadada/market-pilot"
+      }
+    },
+    {
+      "id": "gh-truvd/plugins",
+      "repo": "truvd/plugins",
+      "title": "truvd/plugins",
+      "summary": "Truvd for Codex, Claude Code, Cursor and Antigravity",
+      "url": "https://github.com/truvd/plugins",
+      "stars": 0,
+      "created_at": "2026-12-28T01:50:00Z",
+      "pushed_at": "2027-01-01T23:43:49Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/truvd/plugins"
+      }
+    },
+    {
+      "id": "gh-stevejgreenwood/policyworks-mcp-catalog",
+      "repo": "stevejgreenwood/policyworks-mcp-catalog",
+      "title": "stevejgreenwood/policyworks-mcp-catalog",
+      "summary": "Official catalog of PolicyWorks hosted MCP servers, REST APIs, Apify Actors, and digital developer/creator packs",
+      "url": "https://github.com/stevejgreenwood/policyworks-mcp-catalog",
+      "stars": 0,
+      "created_at": "2026-12-19T19:09:06Z",
+      "pushed_at": "2027-01-01T23:43:17Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/stevejgreenwood/policyworks-mcp-catalog"
+      }
+    },
+    {
+      "id": "gh-designxdevelop/dxd-crimson",
+      "repo": "designxdevelop/dxd-crimson",
+      "title": "designxdevelop/dxd-crimson",
+      "summary": "Type a line, get a film. A free, open-source video maker for Mac, Windows and Linux: AI film, 3D worlds, titles, voices and music on one timeline. Cut it by hand or let your agent do it (MCP). Built by Design X Develop, powered by Blood.",
+      "url": "https://github.com/designxdevelop/dxd-crimson",
+      "stars": 3,
+      "created_at": "2026-12-22T23:34:04Z",
+      "pushed_at": "2027-01-01T23:46:36Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/designxdevelop/dxd-crimson"
+      }
+    },
+    {
+      "id": "gh-rootSunc/USEquity",
+      "repo": "rootSunc/USEquity",
+      "title": "rootSunc/USEquity",
+      "summary": "Open-source US stock market database for backtesting, without survivorship bias. Historical stock data including delisted stocks, point-in-time SEC EDGAR fundamentals, insider trades, 13F and short interest. A local alternative to CRSP, Compustat and",
+      "url": "https://github.com/rootSunc/USEquity",
+      "stars": 2,
+      "created_at": "2026-12-27T22:17:45Z",
+      "pushed_at": "2027-01-01T23:42:17Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T23:50:10.374Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/rootSunc/USEquity"
+      }
+    },
+    {
+      "id": "gh-grantleyzyf-spec/real200",
+      "repo": "grantleyzyf-spec/real200",
+      "title": "grantleyzyf-spec/real200",
+      "summary": "HTTP 200 never proves your site works. Zero-dependency CLI checking ghost downloads, soft-404 shells, redirect/param traps, empty JSON-LD schemas, and AI crawler access.",
+      "url": "https://github.com/grantleyzyf-spec/real200",
+      "stars": 0,
+      "created_at": "2026-12-21T23:06:14Z",
+      "pushed_at": "2027-01-01T17:31:09Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/grantleyzyf-spec/real200"
+      }
+    },
+    {
+      "id": "gh-chaeho95/naver-mail-kit",
+      "repo": "chaeho95/naver-mail-kit",
+      "title": "chaeho95/naver-mail-kit",
+      "summary": "ChatGPT, Claude, Gemini에 네이버 메일을 연결해 메일을 읽고 정리하고 보낼 수 있는 개인용 MCP 서버입니다.",
+      "url": "https://github.com/chaeho95/naver-mail-kit",
+      "stars": 0,
+      "created_at": "2027-01-01T10:17:22Z",
+      "pushed_at": "2027-01-01T17:29:05Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/chaeho95/naver-mail-kit"
+      }
+    },
+    {
+      "id": "gh-JohnLemonNFT/family-park-guide-data",
+      "repo": "JohnLemonNFT/family-park-guide-data",
+      "title": "JohnLemonNFT/family-park-guide-data",
+      "summary": "Verified 2027 Disney World, Disneyland, Epic Universe & Disney Cruise open datasets + free 15-tool Remote MCP & OpenAPI 3.1 server",
+      "url": "https://github.com/JohnLemonNFT/family-park-guide-data",
+      "stars": 0,
+      "created_at": "2026-12-28T02:44:30Z",
+      "pushed_at": "2027-01-01T17:28:48Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/JohnLemonNFT/family-park-guide-data"
+      }
+    },
+    {
+      "id": "gh-AnalystAIlab/analyst-ai-mcp",
+      "repo": "AnalystAIlab/analyst-ai-mcp",
+      "title": "AnalystAIlab/analyst-ai-mcp",
+      "summary": "Official MCP server and CLI metadata for analyst.ai — live user-perspective product testing for web apps, Android builds, and local dev servers.",
+      "url": "https://github.com/AnalystAIlab/analyst-ai-mcp",
+      "stars": 0,
+      "created_at": "2026-12-31T19:15:09Z",
+      "pushed_at": "2027-01-01T17:28:45Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/AnalystAIlab/analyst-ai-mcp"
+      }
+    },
+    {
+      "id": "gh-elarmuzik1993/Lynx-Share-Daw-mcp",
+      "repo": "elarmuzik1993/Lynx-Share-Daw-mcp",
+      "title": "elarmuzik1993/Lynx-Share-Daw-mcp",
+      "summary": "MCP server for LYNX SHARE DAW: let Claude and other AI assistants compose, arrange, mix, automate and render music.",
+      "url": "https://github.com/elarmuzik1993/Lynx-Share-Daw-mcp",
+      "stars": 0,
+      "created_at": "2026-12-26T12:14:04Z",
+      "pushed_at": "2027-01-01T17:28:17Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/elarmuzik1993/Lynx-Share-Daw-mcp"
+      }
+    },
+    {
+      "id": "gh-tUnknownLegend/run-analyzer-mcp",
+      "repo": "tUnknownLegend/run-analyzer-mcp",
+      "title": "tUnknownLegend/run-analyzer-mcp",
+      "summary": "Read-only MCP server and TypeScript SDK for personal Garmin Connect running analytics, training, sleep and recovery.",
+      "url": "https://github.com/tUnknownLegend/run-analyzer-mcp",
+      "stars": 0,
+      "created_at": "2027-01-01T11:23:28Z",
+      "pushed_at": "2027-01-01T17:28:08Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/tUnknownLegend/run-analyzer-mcp"
+      }
+    },
+    {
+      "id": "gh-PeerFinch/peerfinch",
+      "repo": "PeerFinch/peerfinch",
+      "title": "PeerFinch/peerfinch",
+      "summary": "Let your AI agents work together. Ask for a second opinion or share a file across tools and computers. Get the reply in the chat where you started.",
+      "url": "https://github.com/PeerFinch/peerfinch",
+      "stars": 0,
+      "created_at": "2026-12-20T02:05:57Z",
+      "pushed_at": "2027-01-01T17:28:01Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/PeerFinch/peerfinch"
+      }
+    },
+    {
+      "id": "gh-inlux-studio/siliconcraft",
+      "repo": "inlux-studio/siliconcraft",
+      "title": "inlux-studio/siliconcraft",
+      "summary": "AI-Agent-Native Zero-CUDA ComfyUI Doctor/Linter, 6-Track DaVinci Resolve .otio J/L-Cut Compiler & 10-Bit Broadcast QC CLI + MCP Server",
+      "url": "https://github.com/inlux-studio/siliconcraft",
+      "stars": 0,
+      "created_at": "2027-01-01T14:26:00Z",
+      "pushed_at": "2027-01-01T17:27:57Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/inlux-studio/siliconcraft"
+      }
+    },
+    {
+      "id": "gh-invincible2511/titrate-second-brain",
+      "repo": "invincible2511/titrate-second-brain",
+      "title": "invincible2511/titrate-second-brain",
+      "summary": "Local second brain for Claude Code, Codex and other AI agents. Markdown notes, MCP memory server, no cloud, no account. Planned; works today inside Titrate.",
+      "url": "https://github.com/invincible2511/titrate-second-brain",
+      "stars": 0,
+      "created_at": "2026-12-27T03:19:00Z",
+      "pushed_at": "2027-01-01T17:30:11Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/invincible2511/titrate-second-brain"
+      }
+    },
+    {
+      "id": "gh-yehonatanshalit/no-peek-poker",
+      "repo": "yehonatanshalit/no-peek-poker",
+      "title": "yehonatanshalit/no-peek-poker",
+      "summary": "Play poker against your own AI. It never gets your cards. It bluffs, talks back, coaches you, and can teach you the game.",
+      "url": "https://github.com/yehonatanshalit/no-peek-poker",
+      "stars": 0,
+      "created_at": "2026-12-31T21:23:05Z",
+      "pushed_at": "2027-01-01T17:27:21Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/yehonatanshalit/no-peek-poker"
+      }
+    },
+    {
+      "id": "gh-sunmodza/picgrep",
+      "repo": "sunmodza/picgrep",
+      "title": "sunmodza/picgrep",
+      "summary": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "url": "https://github.com/sunmodza/picgrep",
+      "stars": 388,
+      "created_at": "2026-12-29T18:36:56Z",
+      "pushed_at": "2027-01-01T17:26:33Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/sunmodza/picgrep"
+      }
+    },
+    {
+      "id": "gh-grantleyzyf-spec/makeplum-decks-kit",
+      "repo": "grantleyzyf-spec/makeplum-decks-kit",
+      "title": "grantleyzyf-spec/makeplum-decks-kit",
+      "summary": "Zero-dependency CLI, stdio MCP server & Agent Skill for MakePlum 16:9 Interactive HTML Pitch Decks & DESIGN.md templates",
+      "url": "https://github.com/grantleyzyf-spec/makeplum-decks-kit",
+      "stars": 0,
+      "created_at": "2026-12-20T02:17:36Z",
+      "pushed_at": "2027-01-01T17:25:32Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/grantleyzyf-spec/makeplum-decks-kit"
+      }
+    },
+    {
+      "id": "gh-hannsxpeter/jobhawk",
+      "repo": "hannsxpeter/jobhawk",
+      "title": "hannsxpeter/jobhawk",
+      "summary": "Give JobHawk your resume. It finds and ranks jobs, researches employers and can apply automatically by form or email on a schedule. Get a report after every run, track applications privately and practice interviews. Works with ChatGPT, Claude and MCP",
+      "url": "https://github.com/hannsxpeter/jobhawk",
+      "stars": 0,
+      "created_at": "2026-12-30T21:34:56Z",
+      "pushed_at": "2027-01-01T17:25:08Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/hannsxpeter/jobhawk"
+      }
+    },
+    {
+      "id": "gh-StaRKCrypto/nosana-quant-mcp",
+      "repo": "StaRKCrypto/nosana-quant-mcp",
+      "title": "StaRKCrypto/nosana-quant-mcp",
+      "summary": "Open-source MCP server + live dashboard: live Hyperliquid/Polymarket/CEX research jobs on Nosana decentralized GPUs",
+      "url": "https://github.com/StaRKCrypto/nosana-quant-mcp",
+      "stars": 0,
+      "created_at": "2026-12-27T11:32:06Z",
+      "pushed_at": "2027-01-01T17:24:47Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/StaRKCrypto/nosana-quant-mcp"
+      }
+    },
+    {
+      "id": "gh-Amirhosseing/agentsec",
+      "repo": "Amirhosseing/agentsec",
+      "title": "Amirhosseing/agentsec",
+      "summary": "Find risky AI agent and MCP configs before they run. Offline, zero execution.",
+      "url": "https://github.com/Amirhosseing/agentsec",
+      "stars": 0,
+      "created_at": "2026-12-19T06:35:11Z",
+      "pushed_at": "2027-01-01T17:24:47Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-01T17:31:13.098Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Amirhosseing/agentsec"
+      }
+    }
+  ]
+}

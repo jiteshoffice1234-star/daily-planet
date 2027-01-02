@@ -1,0 +1,19 @@
+{
+  "months": [
+    {
+      "month": "2027-01",
+      "files": [
+        "automation-2027-01-02.json",
+        "companies-2027-01-02.json",
+        "courses-2027-01-02.json",
+        "funding-2027-01-02.json",
+        "industry-2027-01-02.json",
+        "internships-2027-01-02.json",
+        "jobs-2027-01-02.json",
+        "models-2027-01-02.json",
+        "research-2027-01-02.json",
+        "tools-2027-01-02.json"
+      ]
+    }
+  ]
+}
