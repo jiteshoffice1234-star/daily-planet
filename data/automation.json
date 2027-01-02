@@ -3,8 +3,216 @@
     "name": "GitHub Search API (public, unauthenticated)",
     "access": "https://api.github.com/search/repositories - subject to GitHub rate limits; new MCP-server-topic repos in the last 14 days"
   },
-  "updated_at": "2027-01-02T06:00:37.363Z",
+  "updated_at": "2027-01-02T06:41:22.391Z",
   "items": [
+    {
+      "id": "gh-marcelosaltori/FarmVault",
+      "repo": "marcelosaltori/FarmVault",
+      "title": "marcelosaltori/FarmVault",
+      "summary": "Cofre de saves de jogos de fazendinha: o que falta para o 100% e o que fazer agora. Só leitura. Windows, Linux, Docker, MCP e API.",
+      "url": "https://github.com/marcelosaltori/FarmVault",
+      "stars": 0,
+      "created_at": "2027-01-02T00:26:51Z",
+      "pushed_at": "2027-01-02T06:39:17Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/marcelosaltori/FarmVault"
+      }
+    },
+    {
+      "id": "gh-EAGLEJT/hookbox-mcp",
+      "repo": "EAGLEJT/hookbox-mcp",
+      "title": "EAGLEJT/hookbox-mcp",
+      "summary": "5-tool (<900 tokens) Agent-Native E2E QA Sandbox MCP: real disposable OTP email inboxes + live webhook capture + signed Stripe/Polar/GitHub/Shopify webhook simulator & replay assertions.",
+      "url": "https://github.com/EAGLEJT/hookbox-mcp",
+      "stars": 0,
+      "created_at": "2027-01-01T13:28:54Z",
+      "pushed_at": "2027-01-02T06:37:27Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/EAGLEJT/hookbox-mcp"
+      }
+    },
+    {
+      "id": "gh-ykwylyyyn/faka-price-radar",
+      "repo": "ykwylyyyn/faka-price-radar",
+      "title": "ykwylyyyn/faka-price-radar",
+      "summary": "卡链通·比价雷达 (faka.wawlp.com) — 全网 4,200+ 发卡与 AI 订阅实时比价公开数据、price-radar-v1 快照与只读 MCP",
+      "url": "https://github.com/ykwylyyyn/faka-price-radar",
+      "stars": 0,
+      "created_at": "2026-12-27T05:55:04Z",
+      "pushed_at": "2027-01-02T06:37:17Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/ykwylyyyn/faka-price-radar"
+      }
+    },
+    {
+      "id": "gh-bbbygal-bit/one-detail-freight-calculator-mcp",
+      "repo": "bbbygal-bit/one-detail-freight-calculator-mcp",
+      "title": "bbbygal-bit/one-detail-freight-calculator-mcp",
+      "summary": "Free CBM shipping calculator for mixed cartons and packaging savings. Connect AI agents via MCP or use the REST API. Includes working examples. No API key required.",
+      "url": "https://github.com/bbbygal-bit/one-detail-freight-calculator-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:17:43Z",
+      "pushed_at": "2027-01-02T06:37:10Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/bbbygal-bit/one-detail-freight-calculator-mcp"
+      }
+    },
+    {
+      "id": "gh-akaasten/fat-loss-plan-mcp",
+      "repo": "akaasten/fat-loss-plan-mcp",
+      "title": "akaasten/fat-loss-plan-mcp",
+      "summary": "Daily calories, macros and a realistic timeline for adult fat loss. Refuses unsafe goals.",
+      "url": "https://github.com/akaasten/fat-loss-plan-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:37:04Z",
+      "pushed_at": "2027-01-02T06:37:12Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/fat-loss-plan-mcp"
+      }
+    },
+    {
+      "id": "gh-akaasten/french-shipping-cost-mcp",
+      "repo": "akaasten/french-shipping-cost-mcp",
+      "title": "akaasten/french-shipping-cost-mcp",
+      "summary": "Yearly shipping cost, free delivery threshold and rate table for French online stores.",
+      "url": "https://github.com/akaasten/french-shipping-cost-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:36:59Z",
+      "pushed_at": "2027-01-02T06:37:08Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/french-shipping-cost-mcp"
+      }
+    },
+    {
+      "id": "gh-akaasten/google-review-tools-mcp",
+      "repo": "akaasten/google-review-tools-mcp",
+      "title": "akaasten/google-review-tools-mcp",
+      "summary": "Reviews needed to reach a Google rating, one-star impact, and reply drafts in French.",
+      "url": "https://github.com/akaasten/google-review-tools-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:36:54Z",
+      "pushed_at": "2027-01-02T06:37:03Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/google-review-tools-mcp"
+      }
+    },
+    {
+      "id": "gh-akaasten/spa-sauna-energy-mcp",
+      "repo": "akaasten/spa-sauna-energy-mcp",
+      "title": "akaasten/spa-sauna-energy-mcp",
+      "summary": "Running cost, heating time, heater size and floor load of hot tubs and saunas in France.",
+      "url": "https://github.com/akaasten/spa-sauna-energy-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:36:50Z",
+      "pushed_at": "2027-01-02T06:37:00Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/spa-sauna-energy-mcp"
+      }
+    },
+    {
+      "id": "gh-akaasten/cv-ats-check-mcp",
+      "repo": "akaasten/cv-ats-check-mcp",
+      "title": "akaasten/cv-ats-check-mcp",
+      "summary": "Check if software can read a French CV, and score it out of 100 on six public criteria.",
+      "url": "https://github.com/akaasten/cv-ats-check-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:36:43Z",
+      "pushed_at": "2027-01-02T06:36:52Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/cv-ats-check-mcp"
+      }
+    },
+    {
+      "id": "gh-andreaskruszakin/SpaceX",
+      "repo": "andreaskruszakin/SpaceX",
+      "title": "andreaskruszakin/SpaceX",
+      "summary": "SpaceX Unofficial Design System: the flight displays of Crew Dragon as open-source web components, design tokens and docs, for people and AI agents. A fan project, not made by SpaceX.",
+      "url": "https://github.com/andreaskruszakin/SpaceX",
+      "stars": 3,
+      "created_at": "2026-12-29T12:30:32Z",
+      "pushed_at": "2027-01-02T06:37:03Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/andreaskruszakin/SpaceX"
+      }
+    },
+    {
+      "id": "gh-akaasten/us-construction-calculator-mcp",
+      "repo": "akaasten/us-construction-calculator-mcp",
+      "title": "akaasten/us-construction-calculator-mcp",
+      "summary": "Gravel tons, concrete bags and mulch yards, with 2026 US price ranges.",
+      "url": "https://github.com/akaasten/us-construction-calculator-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:36:47Z",
+      "pushed_at": "2027-01-02T06:36:55Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/us-construction-calculator-mcp"
+      }
+    },
+    {
+      "id": "gh-akaasten/france-property-tax-mcp",
+      "repo": "akaasten/france-property-tax-mcp",
+      "title": "akaasten/france-property-tax-mcp",
+      "summary": "French property tax (taxe foncière): 2026 rates, estimate from the tax base, buyer/seller split.",
+      "url": "https://github.com/akaasten/france-property-tax-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T06:36:39Z",
+      "pushed_at": "2027-01-02T06:36:48Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/akaasten/france-property-tax-mcp"
+      }
+    },
+    {
+      "id": "gh-lunhui6688-dotcom/bibijia",
+      "repo": "lunhui6688-dotcom/bibijia",
+      "title": "lunhui6688-dotcom/bibijia",
+      "summary": "数字商品全网比价：聊天账号/苹果账号/邮箱/AI订阅最低价，74家商家报价每小时刷新，引流价不计最低",
+      "url": "https://github.com/lunhui6688-dotcom/bibijia",
+      "stars": 0,
+      "created_at": "2027-01-02T06:26:11Z",
+      "pushed_at": "2027-01-02T06:36:27Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:41:22.391Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/lunhui6688-dotcom/bibijia"
+      }
+    },
     {
       "id": "gh-tony8713/first-call",
       "repo": "tony8713/first-call",
