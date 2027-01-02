@@ -3,8 +3,216 @@
     "name": "GitHub Search API (public, unauthenticated)",
     "access": "https://api.github.com/search/repositories - subject to GitHub rate limits; new MCP-server-topic repos in the last 14 days"
   },
-  "updated_at": "2027-01-01T23:50:10.374Z",
+  "updated_at": "2027-01-02T06:00:37.363Z",
   "items": [
+    {
+      "id": "gh-tony8713/first-call",
+      "repo": "tony8713/first-call",
+      "title": "tony8713/first-call",
+      "summary": "Check x402 USDC quotes and OpenAPI prices, or compare AI evaluation logs by case ID. Free CLI, browser demos and four MCP tools. Full reports priced in USDC on Base.",
+      "url": "https://github.com/tony8713/first-call",
+      "stars": 0,
+      "created_at": "2027-01-01T09:02:49Z",
+      "pushed_at": "2027-01-02T06:00:33Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/tony8713/first-call"
+      }
+    },
+    {
+      "id": "gh-arammontana20-dev/blue-cursor-for-gemini",
+      "repo": "arammontana20-dev/blue-cursor-for-gemini",
+      "title": "arammontana20-dev/blue-cursor-for-gemini",
+      "summary": "We reverse engineered Claude's Chrome extension, then built one for Gemini. It clicks, types and fills in forms in your own Chrome. Teach it a job once and run it again without AI. Works with a free Google account.",
+      "url": "https://github.com/arammontana20-dev/blue-cursor-for-gemini",
+      "stars": 2,
+      "created_at": "2026-12-27T17:16:46Z",
+      "pushed_at": "2027-01-02T06:00:07Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/arammontana20-dev/blue-cursor-for-gemini"
+      }
+    },
+    {
+      "id": "gh-viewgum/video-powers",
+      "repo": "viewgum/video-powers",
+      "title": "viewgum/video-powers",
+      "summary": "Video Powers: 69 video MCP servers compared, and free video skills for Claude Code, Codex, Cursor and other AI assistants",
+      "url": "https://github.com/viewgum/video-powers",
+      "stars": 0,
+      "created_at": "2027-01-02T05:35:50Z",
+      "pushed_at": "2027-01-02T06:00:36Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/viewgum/video-powers"
+      }
+    },
+    {
+      "id": "gh-inlux-studio/sitepulse-scrub",
+      "repo": "inlux-studio/sitepulse-scrub",
+      "title": "inlux-studio/sitepulse-scrub",
+      "summary": "Zero-upload browser CAD PDF redactor + zero-dependency AEC/Civil AI privacy CLI, binary EXIF/PDF leak gate, MCP server & Civil VLM eval harness by SitePulse by INLUX.",
+      "url": "https://github.com/inlux-studio/sitepulse-scrub",
+      "stars": 0,
+      "created_at": "2027-01-01T15:18:47Z",
+      "pushed_at": "2027-01-02T05:58:19Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/inlux-studio/sitepulse-scrub"
+      }
+    },
+    {
+      "id": "gh-taichiia/ffr-mcp",
+      "repo": "taichiia/ffr-mcp",
+      "title": "taichiia/ffr-mcp",
+      "summary": "Fast file search & Windows host-side MCP server for AI agents - 36 tools (grep/ls/find/index/report + run, registry, services, ports, event log, screenshots, jobs, restart) for Claude Desktop, Claude Code, Codex & any MCP client. Rust, single exe, ~1",
+      "url": "https://github.com/taichiia/ffr-mcp",
+      "stars": 50,
+      "created_at": "2026-12-26T08:26:37Z",
+      "pushed_at": "2027-01-02T05:58:10Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/taichiia/ffr-mcp"
+      }
+    },
+    {
+      "id": "gh-katbyte/pve-mcp",
+      "repo": "katbyte/pve-mcp",
+      "title": "katbyte/pve-mcp",
+      "summary": "MCP server, CLI and Go SDK for Proxmox VE: audit a cluster, and set up and look after its guests, nodes, storage, network, firewall and users. Tested against a real two-node cluster.",
+      "url": "https://github.com/katbyte/pve-mcp",
+      "stars": 0,
+      "created_at": "2026-12-23T01:12:57Z",
+      "pushed_at": "2027-01-02T05:57:12Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/katbyte/pve-mcp"
+      }
+    },
+    {
+      "id": "gh-onelastxuan/boss-intern-assistant",
+      "repo": "onelastxuan/boss-intern-assistant",
+      "title": "onelastxuan/boss-intern-assistant",
+      "summary": "BossIntern 开源本地求职工作台 & MCP Server (PyPI: uvx boss-intern-mcp)｜支持 BOSS直聘/牛客/实习僧 & 在华外企 Greenhouse/Lever｜兼容 DeepSeek Harness (dsh-plugin)、WorkBuddy、Cherry Studio、Trae、Cursor、Claude Code｜QQ群 738292297",
+      "url": "https://github.com/onelastxuan/boss-intern-assistant",
+      "stars": 2,
+      "created_at": "2026-12-29T17:16:58Z",
+      "pushed_at": "2027-01-02T05:57:12Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/onelastxuan/boss-intern-assistant"
+      }
+    },
+    {
+      "id": "gh-katbyte/pbs-mcp",
+      "repo": "katbyte/pbs-mcp",
+      "title": "katbyte/pbs-mcp",
+      "summary": "MCP server, CLI and Go SDK for Proxmox Backup Server: audit backups, and set up and look after datastores, jobs, tape, users and the server. Tested against a real server.",
+      "url": "https://github.com/katbyte/pbs-mcp",
+      "stars": 0,
+      "created_at": "2026-12-23T01:13:03Z",
+      "pushed_at": "2027-01-02T05:57:01Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/katbyte/pbs-mcp"
+      }
+    },
+    {
+      "id": "gh-katbyte/forgejo-mcp",
+      "repo": "katbyte/forgejo-mcp",
+      "title": "katbyte/forgejo-mcp",
+      "summary": "MCP server, CLI and Go SDK for Forgejo: manage repositories, issues, pull requests, releases and Actions, and audit what needs attention",
+      "url": "https://github.com/katbyte/forgejo-mcp",
+      "stars": 0,
+      "created_at": "2026-12-22T05:07:19Z",
+      "pushed_at": "2027-01-02T05:56:53Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/katbyte/forgejo-mcp"
+      }
+    },
+    {
+      "id": "gh-Frankliu6892/nxtstage",
+      "repo": "Frankliu6892/nxtstage",
+      "title": "Frankliu6892/nxtstage",
+      "summary": "NXT Stage - US trade show booth rentals, CWT drayage, LTL freight BOLs & event swag MCP plugin for Google Antigravity and Gemini CLI.",
+      "url": "https://github.com/Frankliu6892/nxtstage",
+      "stars": 0,
+      "created_at": "2026-12-24T21:10:26Z",
+      "pushed_at": "2027-01-02T05:54:06Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Frankliu6892/nxtstage"
+      }
+    },
+    {
+      "id": "gh-founden-bot/ai-designed-drugs-clinical-evidence",
+      "repo": "founden-bot/ai-designed-drugs-clinical-evidence",
+      "title": "founden-bot/ai-designed-drugs-clinical-evidence",
+      "summary": "What AI did for each of 141 AI-linked drugs in human trials (38 designed by AI), with the source sentence for each. Also 50 independent benchmark audits, a Python client and a script that checks every trial and quote (CC BY 4.0). By NewScience.",
+      "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+      "stars": 0,
+      "created_at": "2026-12-26T08:26:33Z",
+      "pushed_at": "2027-01-02T05:53:41Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence"
+      }
+    },
+    {
+      "id": "gh-founden-bot/ndi-blinded-validation-kit",
+      "repo": "founden-bot/ndi-blinded-validation-kit",
+      "title": "founden-bot/ndi-blinded-validation-kit",
+      "summary": "Blinded concordance study of AI-accelerated science, 8 disciplines, 16 cases (OSF NDI-BC-2026-01, v1.1.1). December 2026 proof packs withdrawn, corrected results: doi.org/10.5281/zenodo.25819332",
+      "url": "https://github.com/founden-bot/ndi-blinded-validation-kit",
+      "stars": 0,
+      "created_at": "2026-12-30T19:01:19Z",
+      "pushed_at": "2027-01-02T05:53:45Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/ndi-blinded-validation-kit"
+      }
+    },
+    {
+      "id": "gh-founden-bot/biotech-event-data",
+      "repo": "founden-bot/biotech-event-data",
+      "title": "founden-bot/biotech-event-data",
+      "summary": "Biotech catalysts before JPM 2027 (144 talks, 117 FDA decision dates, 82 specialist 13F funds) as open data, with the newscience Python package",
+      "url": "https://github.com/founden-bot/biotech-event-data",
+      "stars": 0,
+      "created_at": "2026-12-28T17:25:38Z",
+      "pushed_at": "2027-01-02T05:53:32Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T06:00:37.363Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/biotech-event-data"
+      }
+    },
     {
       "id": "gh-KineticSoftware/Chordly",
       "repo": "KineticSoftware/Chordly",

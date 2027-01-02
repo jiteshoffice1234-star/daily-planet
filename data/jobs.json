@@ -4,7 +4,7 @@
     "access": "https://remotive.com/api/remote-jobs + https://remoteok.com/api - public feeds used with attribution",
     "note": "AI-related roles filtered by keyword; statuses recomputed from last_verified and deadlines on every page load"
   },
-  "updated_at": "2027-01-01T23:50:09.975Z",
+  "updated_at": "2027-01-02T06:00:36.874Z",
   "items": [
     {
       "id": "remoteok-1139624",
