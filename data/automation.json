@@ -3,8 +3,216 @@
     "name": "GitHub Search API (public, unauthenticated)",
     "access": "https://api.github.com/search/repositories - subject to GitHub rate limits; new MCP-server-topic repos in the last 14 days"
   },
-  "updated_at": "2027-01-02T11:43:11.616Z",
+  "updated_at": "2027-01-02T13:54:30.649Z",
   "items": [
+    {
+      "id": "gh-kodee-systems/shrinkee-mcp",
+      "repo": "kodee-systems/shrinkee-mcp",
+      "title": "kodee-systems/shrinkee-mcp",
+      "summary": "Official Shrinkee MCP server: compress, convert and resize images from your AI assistant",
+      "url": "https://github.com/kodee-systems/shrinkee-mcp",
+      "stars": 0,
+      "created_at": "2026-12-25T13:41:38Z",
+      "pushed_at": "2027-01-02T13:53:38Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/kodee-systems/shrinkee-mcp"
+      }
+    },
+    {
+      "id": "gh-founden-bot/us-cdl-study-and-pay-guide",
+      "repo": "founden-bot/us-cdl-study-and-pay-guide",
+      "title": "founden-bot/us-cdl-study-and-pay-guide",
+      "summary": "January 2027 Free FMCSA Class A & B CDL Pre-Trip Inspection, 6-Step L-A-B Air Brakes Simulator, DOT English Test & US CDL Pay Benchmarks (EN + ES) by CDLJobs.Now",
+      "url": "https://github.com/founden-bot/us-cdl-study-and-pay-guide",
+      "stars": 0,
+      "created_at": "2026-12-23T23:50:47Z",
+      "pushed_at": "2027-01-02T13:53:37Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/us-cdl-study-and-pay-guide"
+      }
+    },
+    {
+      "id": "gh-0xAgentive/TickLite",
+      "repo": "0xAgentive/TickLite",
+      "title": "0xAgentive/TickLite",
+      "summary": "Open-source local-first TickTick alternative for Windows & Android with SQLite, Pomodoro, habits, safe AI/MCP, and multi-account VPS sync.",
+      "url": "https://github.com/0xAgentive/TickLite",
+      "stars": 4,
+      "created_at": "2026-12-20T17:10:17Z",
+      "pushed_at": "2027-01-02T13:53:20Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/0xAgentive/TickLite"
+      }
+    },
+    {
+      "id": "gh-ducrz/cupomdescontos-mcp",
+      "repo": "ducrz/cupomdescontos-mcp",
+      "title": "ducrz/cupomdescontos-mcp",
+      "summary": "Remote MCP server for coupons in Brazil (read-only, no key) - https://cupomdescontos.com/mcp",
+      "url": "https://github.com/ducrz/cupomdescontos-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T13:44:15Z",
+      "pushed_at": "2027-01-02T13:52:54Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/ducrz/cupomdescontos-mcp"
+      }
+    },
+    {
+      "id": "gh-arshiaxbt/wireseal",
+      "repo": "arshiaxbt/wireseal",
+      "title": "arshiaxbt/wireseal",
+      "summary": "Open-source AI API gateway routing zero-card free providers behind OpenAI, Anthropic, and MCP endpoints with Ed25519 receipts, C2SP Merkle logs, :redact/:online/:cache, and 0% BYOK markup.",
+      "url": "https://github.com/arshiaxbt/wireseal",
+      "stars": 42,
+      "created_at": "2026-12-21T22:44:07Z",
+      "pushed_at": "2027-01-02T13:52:34Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/arshiaxbt/wireseal"
+      }
+    },
+    {
+      "id": "gh-LaertesAI/laertes-budget-mcp",
+      "repo": "LaertesAI/laertes-budget-mcp",
+      "title": "LaertesAI/laertes-budget-mcp",
+      "summary": "Rust MCP server + CLI that compresses long build/test/diff output to a hard byte budget without dropping error lines.",
+      "url": "https://github.com/LaertesAI/laertes-budget-mcp",
+      "stars": 0,
+      "created_at": "2027-01-01T18:37:24Z",
+      "pushed_at": "2027-01-02T13:51:55Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/LaertesAI/laertes-budget-mcp"
+      }
+    },
+    {
+      "id": "gh-QuantumBisonDominate/claude-mcp-agent-skills",
+      "repo": "QuantumBisonDominate/claude-mcp-agent-skills",
+      "title": "QuantumBisonDominate/claude-mcp-agent-skills",
+      "summary": "Model Context Protocol (MCP) Servers & Claude Tooling Patterns — AI Agent Skills (SKILL.md) for Claude Code, Cursor, Codex & Windsurf",
+      "url": "https://github.com/QuantumBisonDominate/claude-mcp-agent-skills",
+      "stars": 18,
+      "created_at": "2026-12-31T18:54:01Z",
+      "pushed_at": "2027-01-02T13:52:42Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/QuantumBisonDominate/claude-mcp-agent-skills"
+      }
+    },
+    {
+      "id": "gh-oaslananka/kafes",
+      "repo": "oaslananka/kafes",
+      "title": "oaslananka/kafes",
+      "summary": "Local-first security and privacy observability for Windows, Linux and Raspberry Pi, correlating application, file and network evidence with an optional self-hosted mTLS hub and MCP interface.",
+      "url": "https://github.com/oaslananka/kafes",
+      "stars": 0,
+      "created_at": "2027-01-02T11:50:11Z",
+      "pushed_at": "2027-01-02T13:53:44Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/oaslananka/kafes"
+      }
+    },
+    {
+      "id": "gh-huangqiang168/caselens",
+      "repo": "huangqiang168/caselens",
+      "title": "huangqiang168/caselens",
+      "summary": "零依赖本地离线案卷/文档审阅助手：自动脱敏、时间轴、语义知识图谱、RAG 问答、MCP Server 与 Agent Skill，支持 docx/pdf 与自定义规则",
+      "url": "https://github.com/huangqiang168/caselens",
+      "stars": 1,
+      "created_at": "2026-12-27T04:03:12Z",
+      "pushed_at": "2027-01-02T13:54:25Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/huangqiang168/caselens"
+      }
+    },
+    {
+      "id": "gh-EvgeniyBalashov/felizo-mcp",
+      "repo": "EvgeniyBalashov/felizo-mcp",
+      "title": "EvgeniyBalashov/felizo-mcp",
+      "summary": "Felizo MCP server: find venues with online booking, see free times and prices, hold a time for 10 minutes.",
+      "url": "https://github.com/EvgeniyBalashov/felizo-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T13:49:43Z",
+      "pushed_at": "2027-01-02T13:50:07Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/EvgeniyBalashov/felizo-mcp"
+      }
+    },
+    {
+      "id": "gh-octasoft-ltd/scredf-mcp",
+      "repo": "octasoft-ltd/scredf-mcp",
+      "title": "octasoft-ltd/scredf-mcp",
+      "summary": "Local MCP server for ScreDF. Create PDFs, take screenshots, list templates and check usage from your AI client.",
+      "url": "https://github.com/octasoft-ltd/scredf-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T12:07:45Z",
+      "pushed_at": "2027-01-02T13:48:15Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/octasoft-ltd/scredf-mcp"
+      }
+    },
+    {
+      "id": "gh-lahudra/tersagraph",
+      "repo": "lahudra/tersagraph",
+      "title": "lahudra/tersagraph",
+      "summary": "One local Rust MCP tool for code graphs, symbol search and scoped edits. Tree-sitter, incremental cache, no LSP.",
+      "url": "https://github.com/lahudra/tersagraph",
+      "stars": 0,
+      "created_at": "2027-01-02T12:57:39Z",
+      "pushed_at": "2027-01-02T13:48:26Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/lahudra/tersagraph"
+      }
+    },
+    {
+      "id": "gh-Huo-zai-feng-lang-li/cdp-bridge-mcp",
+      "repo": "Huo-zai-feng-lang-li/cdp-bridge-mcp",
+      "title": "Huo-zai-feng-lang-li/cdp-bridge-mcp",
+      "summary": "CDP Bridge MCP：连接 MCP 客户端与真实登录态浏览器会话的桥接服务，一个极简插件实现浏览器与Harness的互通。",
+      "url": "https://github.com/Huo-zai-feng-lang-li/cdp-bridge-mcp",
+      "stars": 0,
+      "created_at": "2026-12-29T12:13:13Z",
+      "pushed_at": "2027-01-02T13:48:18Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T13:54:30.649Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Huo-zai-feng-lang-li/cdp-bridge-mcp"
+      }
+    },
     {
       "id": "gh-weardo/soupup-whisper-mcp",
       "repo": "weardo/soupup-whisper-mcp",
