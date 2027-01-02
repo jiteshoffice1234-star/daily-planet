@@ -3,8 +3,232 @@
     "name": "GitHub Search API (public, unauthenticated)",
     "access": "https://api.github.com/search/repositories - subject to GitHub rate limits; new MCP-server-topic repos in the last 14 days"
   },
-  "updated_at": "2027-01-02T13:54:30.649Z",
+  "updated_at": "2027-01-02T15:27:14.787Z",
   "items": [
+    {
+      "id": "gh-rakiyoshi/cubase-mcp",
+      "repo": "rakiyoshi/cubase-mcp",
+      "title": "rakiyoshi/cubase-mcp",
+      "summary": "Experimental MCP server for controlling Cubase, adjusting Serum 2 parameters, and analyzing audio via loopback.",
+      "url": "https://github.com/rakiyoshi/cubase-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T15:12:07Z",
+      "pushed_at": "2027-01-02T15:27:07Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/rakiyoshi/cubase-mcp"
+      }
+    },
+    {
+      "id": "gh-fenjo26/Colab-UI",
+      "repo": "fenjo26/Colab-UI",
+      "title": "fenjo26/Colab-UI",
+      "summary": "Chat with open LLMs on your own Google Colab GPU, in a few clicks. Windows, macOS, Linux.",
+      "url": "https://github.com/fenjo26/Colab-UI",
+      "stars": 0,
+      "created_at": "2027-01-02T13:03:10Z",
+      "pushed_at": "2027-01-02T15:27:09Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/fenjo26/Colab-UI"
+      }
+    },
+    {
+      "id": "gh-TheAhmedZia/tldrowser",
+      "repo": "TheAhmedZia/tldrowser",
+      "title": "TheAhmedZia/tldrowser",
+      "summary": "Agent browser for AI agents that returns only what matters. MCP server for Claude Code, Codex and Cursor: hidden signed-in Chrome, PDFs, tables, video transcripts, few tokens.",
+      "url": "https://github.com/TheAhmedZia/tldrowser",
+      "stars": 0,
+      "created_at": "2027-01-02T03:36:39Z",
+      "pushed_at": "2027-01-02T15:26:43Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/TheAhmedZia/tldrowser"
+      }
+    },
+    {
+      "id": "gh-CompatifyIO/compatify-plugin",
+      "repo": "CompatifyIO/compatify-plugin",
+      "title": "CompatifyIO/compatify-plugin",
+      "summary": "Checks whether an accessory, part or refill works with a device or appliance: chargers, cases, ink, filters, coffee pods, mounts and more. If it can't confirm a match, it says so.",
+      "url": "https://github.com/CompatifyIO/compatify-plugin",
+      "stars": 0,
+      "created_at": "2026-12-25T03:07:50Z",
+      "pushed_at": "2027-01-02T15:26:52Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/CompatifyIO/compatify-plugin"
+      }
+    },
+    {
+      "id": "gh-Fundryi/modranth",
+      "repo": "Fundryi/modranth",
+      "title": "Fundryi/modranth",
+      "summary": "The Modrinth App without the ads, for free, plus an MCP server for your AI. Modranth is an add-on, not a fork: you keep your launcher and its updates. Claude, Codex or Cursor can find out why a modpack crashes and fix the mods. Also themes, quick sea",
+      "url": "https://github.com/Fundryi/modranth",
+      "stars": 8,
+      "created_at": "2026-12-24T15:53:08Z",
+      "pushed_at": "2027-01-02T15:26:30Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Fundryi/modranth"
+      }
+    },
+    {
+      "id": "gh-alicelabs-llc/repopulso",
+      "repo": "alicelabs-llc/repopulso",
+      "title": "alicelabs-llc/repopulso",
+      "summary": "Hourly GitHub discovery radar in Rust: rising repositories, hidden gems, revival candidates, public evidence and shareable filters.",
+      "url": "https://github.com/alicelabs-llc/repopulso",
+      "stars": 0,
+      "created_at": "2026-12-21T19:24:48Z",
+      "pushed_at": "2027-01-02T15:25:05Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/alicelabs-llc/repopulso"
+      }
+    },
+    {
+      "id": "gh-satyasootar/tavlane",
+      "repo": "satyasootar/tavlane",
+      "title": "satyasootar/tavlane",
+      "summary": "A local project manager for one person and their AI agents: Windows, macOS, Linux",
+      "url": "https://github.com/satyasootar/tavlane",
+      "stars": 31,
+      "created_at": "2026-12-28T05:26:29Z",
+      "pushed_at": "2027-01-02T15:24:06Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/satyasootar/tavlane"
+      }
+    },
+    {
+      "id": "gh-cairnscale/uk-compliance-mcp",
+      "repo": "cairnscale/uk-compliance-mcp",
+      "title": "cairnscale/uk-compliance-mcp",
+      "summary": "Local MCP server for UK Peppol invoices, public bids, balance sheets, VAT and CIS calculations and Making Tax Digital checks.",
+      "url": "https://github.com/cairnscale/uk-compliance-mcp",
+      "stars": 0,
+      "created_at": "2027-01-01T17:45:42Z",
+      "pushed_at": "2027-01-02T15:22:31Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/cairnscale/uk-compliance-mcp"
+      }
+    },
+    {
+      "id": "gh-Prateeks16/trafficmcp",
+      "repo": "Prateeks16/trafficmcp",
+      "title": "Prateeks16/trafficmcp",
+      "summary": "HTTP(S) debugging proxy for coding agents, with an MCP server and a web UI",
+      "url": "https://github.com/Prateeks16/trafficmcp",
+      "stars": 0,
+      "created_at": "2026-12-31T12:09:30Z",
+      "pushed_at": "2027-01-02T15:22:15Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Prateeks16/trafficmcp"
+      }
+    },
+    {
+      "id": "gh-skyness0208/layered-simworld",
+      "repo": "skyness0208/layered-simworld",
+      "title": "skyness0208/layered-simworld",
+      "summary": "Layered world simulation engine (Out-chat / Sim-chat) for Google Antigravity with deterministic SQLite state, revision branching, and a read-only World Atlas viewer.",
+      "url": "https://github.com/skyness0208/layered-simworld",
+      "stars": 0,
+      "created_at": "2026-12-29T01:18:18Z",
+      "pushed_at": "2027-01-02T15:21:57Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/skyness0208/layered-simworld"
+      }
+    },
+    {
+      "id": "gh-open-data-benchmarks/voc-radar",
+      "repo": "open-data-benchmarks/voc-radar",
+      "title": "open-data-benchmarks/voc-radar",
+      "summary": "100% free, zero-API-key Python stdlib radar monitoring Hacker News, Reddit, GitHub Issues, RSS & Statuspage for VoC pain signals and outages — SQLite dedup + Slack/Discord/Feishu/Telegram + MCP + SKILL.md.",
+      "url": "https://github.com/open-data-benchmarks/voc-radar",
+      "stars": 0,
+      "created_at": "2026-12-22T00:06:53Z",
+      "pushed_at": "2027-01-02T15:21:24Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/open-data-benchmarks/voc-radar"
+      }
+    },
+    {
+      "id": "gh-tunnckoCoreHQ/hyper-blood",
+      "repo": "tunnckoCoreHQ/hyper-blood",
+      "title": "tunnckoCoreHQ/hyper-blood",
+      "summary": "A web framework for Blood. Write your API once and get the server, OpenAPI, MCP server and tools, auth stack, a CLI and typed clients in 15 languages",
+      "url": "https://github.com/tunnckoCoreHQ/hyper-blood",
+      "stars": 27,
+      "created_at": "2026-12-23T10:53:13Z",
+      "pushed_at": "2027-01-02T15:21:54Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/tunnckoCoreHQ/hyper-blood"
+      }
+    },
+    {
+      "id": "gh-chinoed10-oss/apishift-mcp",
+      "repo": "chinoed10-oss/apishift-mcp",
+      "title": "chinoed10-oss/apishift-mcp",
+      "summary": "Remote Streamable HTTP MCP server tracking API pricing hikes, LLM deprecations, rate limits & ToS diffs across 107 official sources (33 AI & Cloud vendors).",
+      "url": "https://github.com/chinoed10-oss/apishift-mcp",
+      "stars": 0,
+      "created_at": "2026-12-25T22:32:06Z",
+      "pushed_at": "2027-01-02T15:20:55Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/chinoed10-oss/apishift-mcp"
+      }
+    },
+    {
+      "id": "gh-rimesekai/pwsh7-runner-go",
+      "repo": "rimesekai/pwsh7-runner-go",
+      "title": "rimesekai/pwsh7-runner-go",
+      "summary": "再见了，所有的powershell5.1肘击 (Go Edition) | Zero-dependency single-file Go MCP server for pwsh 7 & Git Bash on Windows with Win32 Job Object + Toolhelp32 cleanup",
+      "url": "https://github.com/rimesekai/pwsh7-runner-go",
+      "stars": 0,
+      "created_at": "2027-01-02T15:10:36Z",
+      "pushed_at": "2027-01-02T15:21:01Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T15:27:14.787Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/rimesekai/pwsh7-runner-go"
+      }
+    },
     {
       "id": "gh-kodee-systems/shrinkee-mcp",
       "repo": "kodee-systems/shrinkee-mcp",
