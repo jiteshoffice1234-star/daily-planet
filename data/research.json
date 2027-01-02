@@ -4,7 +4,7 @@
     "access": "http://export.arxiv.org/api/query - official public API",
     "note": "cs.AI / cs.CL / cs.LG latest submissions; abstracts quoted from arXiv"
   },
-  "updated_at": "2027-01-02T10:01:36.712Z",
+  "updated_at": "2027-01-02T11:43:10.326Z",
   "items": [
     {
       "id": "http://arxiv.org/abs/2612.51184v1",

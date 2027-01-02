@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:01:38.356Z",
+  "updated_at": "2027-01-02T11:43:12.966Z",
   "sources": [
     {
       "id": "taaft",
@@ -25,7 +25,7 @@
       "categories": [
         "models"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 33 records",
       "ok": true
     },
@@ -39,7 +39,7 @@
       "categories": [
         "research"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     },
@@ -81,7 +81,7 @@
       "categories": [
         "automation"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 15 records",
       "ok": true
     },
@@ -95,7 +95,7 @@
       "categories": [
         "industry"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     },
@@ -109,7 +109,7 @@
       "categories": [
         "industry"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     },
@@ -123,7 +123,7 @@
       "categories": [
         "industry"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     },
@@ -137,7 +137,7 @@
       "categories": [
         "industry"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     },
@@ -151,7 +151,7 @@
       "categories": [
         "industry"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     },
@@ -165,7 +165,7 @@
       "categories": [
         "industry"
       ],
-      "last_check": "2027-01-02 10-01-38Z",
+      "last_check": "2027-01-02 11-43-12Z",
       "last_result": "ok: 0 records",
       "ok": true
     }

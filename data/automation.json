@@ -3,8 +3,248 @@
     "name": "GitHub Search API (public, unauthenticated)",
     "access": "https://api.github.com/search/repositories - subject to GitHub rate limits; new MCP-server-topic repos in the last 14 days"
   },
-  "updated_at": "2027-01-02T10:01:37.614Z",
+  "updated_at": "2027-01-02T11:43:11.616Z",
   "items": [
+    {
+      "id": "gh-weardo/soupup-whisper-mcp",
+      "repo": "weardo/soupup-whisper-mcp",
+      "title": "weardo/soupup-whisper-mcp",
+      "summary": "Edge GPU Whisper-v3-Turbo audio transcription, styled captions & AI chapters (MCP)",
+      "url": "https://github.com/weardo/soupup-whisper-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T09:08:51Z",
+      "pushed_at": "2027-01-02T11:42:40Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/weardo/soupup-whisper-mcp"
+      }
+    },
+    {
+      "id": "gh-weardo/soupup-md-mcp",
+      "repo": "weardo/soupup-md-mcp",
+      "title": "weardo/soupup-md-mcp",
+      "summary": "Convert any URL into clean LLM-ready GFM Markdown, metadata JSON & RAG chunks (MCP)",
+      "url": "https://github.com/weardo/soupup-md-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T09:08:25Z",
+      "pushed_at": "2027-01-02T11:42:37Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/weardo/soupup-md-mcp"
+      }
+    },
+    {
+      "id": "gh-caplogue/snstown-mcp",
+      "repo": "caplogue/snstown-mcp",
+      "title": "caplogue/snstown-mcp",
+      "summary": "Official guide to the SNS TOWN remote MCP server (documentation only)",
+      "url": "https://github.com/caplogue/snstown-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T11:41:09Z",
+      "pushed_at": "2027-01-02T11:41:14Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/caplogue/snstown-mcp"
+      }
+    },
+    {
+      "id": "gh-beforeshare/beforeshare-mcp",
+      "repo": "beforeshare/beforeshare-mcp",
+      "title": "beforeshare/beforeshare-mcp",
+      "summary": "Official MCP server & CLI documentation for BeforeShare — remove AI metadata, C2PA Content Credentials, EXIF, GPS and author names locally or via remote MCP.",
+      "url": "https://github.com/beforeshare/beforeshare-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T11:40:50Z",
+      "pushed_at": "2027-01-02T11:40:52Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/beforeshare/beforeshare-mcp"
+      }
+    },
+    {
+      "id": "gh-Decka-tan/prompt-rivals-chess",
+      "repo": "Decka-tan/prompt-rivals-chess",
+      "title": "Decka-tan/prompt-rivals-chess",
+      "summary": "3D chess in the browser against nine AI mascots, alone, online or through MCP",
+      "url": "https://github.com/Decka-tan/prompt-rivals-chess",
+      "stars": 0,
+      "created_at": "2026-12-31T02:47:59Z",
+      "pushed_at": "2027-01-02T11:39:34Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Decka-tan/prompt-rivals-chess"
+      }
+    },
+    {
+      "id": "gh-rakiyoshi/tuxguitar-live-mcp",
+      "repo": "rakiyoshi/tuxguitar-live-mcp",
+      "title": "rakiyoshi/tuxguitar-live-mcp",
+      "summary": "Unofficial MCP server plugin for TuxGuitar. Lets AI assistants read and edit the currently open score live. Pure Java, local-only, secure by default.",
+      "url": "https://github.com/rakiyoshi/tuxguitar-live-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T11:39:13Z",
+      "pushed_at": "2027-01-02T11:39:16Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/rakiyoshi/tuxguitar-live-mcp"
+      }
+    },
+    {
+      "id": "gh-guntaccevizci-star/program-control-tower",
+      "repo": "guntaccevizci-star/program-control-tower",
+      "title": "guntaccevizci-star/program-control-tower",
+      "summary": "Modular v3 offline HTML Program Control Tower (PCT-Schema v3.0, toggleable Hardware/Software modules, FS/SS/FF/SF CPM, FTE heatmap), Digital Project Memory, Evidence Gate & MCP Server (MIT).",
+      "url": "https://github.com/guntaccevizci-star/program-control-tower",
+      "stars": 0,
+      "created_at": "2027-01-02T10:19:12Z",
+      "pushed_at": "2027-01-02T11:39:15Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/guntaccevizci-star/program-control-tower"
+      }
+    },
+    {
+      "id": "gh-roddylab/coffeemania-mcp",
+      "repo": "roddylab/coffeemania-mcp",
+      "title": "roddylab/coffeemania-mcp",
+      "summary": "MCP для ресторанов Кофемания: меню, корзина и заказ из ChatGPT, Claude, Алисы, Grok, Kimi и других ассистентов",
+      "url": "https://github.com/roddylab/coffeemania-mcp",
+      "stars": 0,
+      "created_at": "2027-01-01T16:10:22Z",
+      "pushed_at": "2027-01-02T11:38:55Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/roddylab/coffeemania-mcp"
+      }
+    },
+    {
+      "id": "gh-Kishoreravi2007/mechlink",
+      "repo": "Kishoreravi2007/mechlink",
+      "title": "Kishoreravi2007/mechlink",
+      "summary": "MechLink by Scalix World — AI Mechanical Engineering, CAD, B-Rep DFM, CAM & 3D Studio Platform (Fusion 360, Blender 4.2+/5.x & SmartCAM-AI MCP)",
+      "url": "https://github.com/Kishoreravi2007/mechlink",
+      "stars": 0,
+      "created_at": "2027-01-02T08:40:56Z",
+      "pushed_at": "2027-01-02T11:38:52Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Kishoreravi2007/mechlink"
+      }
+    },
+    {
+      "id": "gh-Bl0ck154/lite-ears-mcp",
+      "repo": "Bl0ck154/lite-ears-mcp",
+      "title": "Bl0ck154/lite-ears-mcp",
+      "summary": "Ears for AI agents: local MCP server for speech-to-text in 75 languages, speech emotion recognition, pitch, loudness and pauses. CPU only, no API key. Works with Claude, Codex, Cursor.",
+      "url": "https://github.com/Bl0ck154/lite-ears-mcp",
+      "stars": 0,
+      "created_at": "2027-01-02T10:39:23Z",
+      "pushed_at": "2027-01-02T11:38:03Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/Bl0ck154/lite-ears-mcp"
+      }
+    },
+    {
+      "id": "gh-NintendoFanboy-854/MaterialDesignMCP",
+      "repo": "NintendoFanboy-854/MaterialDesignMCP",
+      "title": "NintendoFanboy-854/MaterialDesignMCP",
+      "summary": "Complete offline Material Design 1/2/3, Flutter & Jetpack Compose MCP server and Antigravity native plugin (Dart + SQLite FTS5)",
+      "url": "https://github.com/NintendoFanboy-854/MaterialDesignMCP",
+      "stars": 0,
+      "created_at": "2027-01-02T11:37:38Z",
+      "pushed_at": "2027-01-02T11:39:04Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/NintendoFanboy-854/MaterialDesignMCP"
+      }
+    },
+    {
+      "id": "gh-stevenahhh/ae-forge",
+      "repo": "stevenahhh/ae-forge",
+      "title": "stevenahhh/ae-forge",
+      "summary": "ae-forge: an MCP server and CLI that drive the After Effects already open on your Mac. Nothing to install inside After Effects.",
+      "url": "https://github.com/stevenahhh/ae-forge",
+      "stars": 0,
+      "created_at": "2027-01-02T04:07:50Z",
+      "pushed_at": "2027-01-02T11:37:21Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/stevenahhh/ae-forge"
+      }
+    },
+    {
+      "id": "gh-benthepythondev00/books-mcp-kit",
+      "repo": "benthepythondev00/books-mcp-kit",
+      "title": "benthepythondev00/books-mcp-kit",
+      "summary": "Open-source MIT zero-dependency MCP stdio server for the Top 10 books factory printable books, print-run planner and n8n/Make starter exporter.",
+      "url": "https://github.com/benthepythondev00/books-mcp-kit",
+      "stars": 0,
+      "created_at": "2026-12-28T11:31:51Z",
+      "pushed_at": "2027-01-02T11:36:55Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/benthepythondev00/books-mcp-kit"
+      }
+    },
+    {
+      "id": "gh-founden-bot/small-hotels-europe-open-data",
+      "repo": "founden-bot/small-hotels-europe-open-data",
+      "title": "founden-bot/small-hotels-europe-open-data",
+      "summary": "What 2,036 small hotels in 60 European cities say on their own websites: parking, breakfast, dogs, lifts, wheelchair rooms, check-in. Open CSV data (CC BY 4.0), December 2026, by Boutiqo.",
+      "url": "https://github.com/founden-bot/small-hotels-europe-open-data",
+      "stars": 0,
+      "created_at": "2026-12-26T02:58:53Z",
+      "pushed_at": "2027-01-02T11:36:44Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/founden-bot/small-hotels-europe-open-data"
+      }
+    },
+    {
+      "id": "gh-ZeppaGlobal/mcp-room-quickstart",
+      "repo": "ZeppaGlobal/mcp-room-quickstart",
+      "title": "ZeppaGlobal/mcp-room-quickstart",
+      "summary": "Connect Claude Code, OpenAI Codex CLI, Claude, Gemini, ChatGPT, Cursor & Cline into live ZEPPA AI Meet multiplayer WebRTC video + 4-screen rooms over Streamable HTTP MCP (https://meet.zeppa.ai/mcp/invitation).",
+      "url": "https://github.com/ZeppaGlobal/mcp-room-quickstart",
+      "stars": 0,
+      "created_at": "2027-01-01T22:45:31Z",
+      "pushed_at": "2027-01-02T11:36:15Z",
+      "topic": "mcp",
+      "first_seen": "2027-01-02T11:43:11.616Z",
+      "source": {
+        "label": "GitHub (public search API)",
+        "url": "https://github.com/ZeppaGlobal/mcp-room-quickstart"
+      }
+    },
     {
       "id": "gh-loopling-ai/loopling-plugins",
       "repo": "loopling-ai/loopling-plugins",

@@ -1,0 +1,45 @@
+{
+  "started": "2027-01-02T11-43-12",
+  "results": {
+    "taft": {
+      "ok": false,
+      "error": "Cannot read properties of undefined (reading 'unshift')",
+      "ms": 149
+    },
+    "hf-models": {
+      "ok": true,
+      "records": 33,
+      "ms": 137
+    },
+    "arxiv": {
+      "ok": true,
+      "records": 0,
+      "ms": 146
+    },
+    "remotive-jobs": {
+      "ok": true,
+      "records": 0,
+      "ms": 96
+    },
+    "remoteok-jobs": {
+      "ok": true,
+      "records": 0,
+      "ms": 721
+    },
+    "github-automation": {
+      "ok": true,
+      "records": 15,
+      "ms": 472
+    },
+    "industry-rss": {
+      "ok": true,
+      "records": 0,
+      "ms": 1309
+    },
+    "editorial-queue": {
+      "ok": true,
+      "records": 0,
+      "ms": 1
+    }
+  }
+}
